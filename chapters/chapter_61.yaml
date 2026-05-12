@@ -1,0 +1,569 @@
+chapter: 61
+chapter_title: "Articles of apparel and clothing accessories, knitted or crocheted"
+hts_revision: "2026 HTS Revision 7"
+hts_revision_date: "2026-02-20"
+section: "XI"
+section_title: "Textiles and Textile Articles"
+section_notes_summary: >
+  Section XI covers textiles and textile articles (Chapters 50-63). Key exclusions include:
+  animal bristles, human hair articles, asbestos, sensitized textiles, plastic/rubber impregnated fabrics,
+  furskin, footwear, headgear, furniture/bedding, toys, and brushes. Section Note 3 clarifies that
+  textile garments of different headings classify in their own headings even if put up in sets for retail sale.
+  "Textile garments" means garments of headings 6101 to 6114 and 6201 to 6211.
+
+chapter_notes_summary: >
+  Chapter 61 applies only to made up knitted or crocheted articles. Key notes define:
+  "suit" (Note 3a), "ensemble" (Note 3b), "ski-suit" (Note 7), and "babies' garments" (Note 6a: body height not exceeding 86 cm).
+  Note 9: Left-over-right closure at front = men's/boys'; right-over-left = women's/girls'.
+  Note 4: Headings 6105/6106 exclude garments with pockets below waist, ribbed waistband, <10 stitches/cm,
+  and sleeveless garments (for 6105). Note 5: Heading 6109 excludes garments with drawstring or ribbed waistband.
+  Note 8: Garments prima facie classifiable in both 6113 and other headings go to 6113 (excluding 6111).
+  Note 10: Articles may be made of metal thread.
+
+statistical_note_3: >
+  For purposes of this chapter, statistical provisions for sweaters include garments, whether or not known
+  as pullovers, vests or cardigans, the outer surfaces of which are constructed essentially with 9 or fewer
+  stitches per 2 centimeters measured in the direction the stitches are formed, in each direction counted
+  on an area measuring at least 10 cm by 10 cm.
+
+exclusions:
+  - condition: "Woven or non-knitted/crocheted apparel"
+    redirects_to: "Chapter 62"
+    note: "Chapter 61 applies ONLY to knitted or crocheted articles. Woven garments go to Chapter 62."
+  - condition: "Goods of heading 6212 (brassieres, girders, corsets, braces, suspenders, garters)"
+    redirects_to: "6212"
+    note: "Chapter Note 2(a)"
+  - condition: "Worn clothing or other worn articles"
+    redirects_to: "6309"
+    note: "Chapter Note 2(b)"
+  - condition: "Orthopedic appliances, surgical belts, trusses or the like"
+    redirects_to: "9021"
+    note: "Chapter Note 2(c). But see HQ H354096 - support socks may still be 6115, not 9021."
+  - condition: "Imitation jewelry of heading 7117"
+    redirects_to: "7117"
+    note: "Knitted accessories that are jewelry"
+  - condition: "Knitted or crocheted fabrics in piece form (not made up)"
+    redirects_to: "Chapter 60"
+    note: "Chapter applies only to 'made up' articles"
+
+headings:
+  - code: "6101"
+    description: "Men's or boys' overcoats, carcoats, capes, cloaks, anoraks (including ski-jackets), windbreakers and similar articles, knitted or crocheted, other than those of heading 6103"
+    gender: men
+  - code: "6102"
+    description: "Women's or girls' overcoats, carcoats, capes, cloaks, anoraks (including ski-jackets), windbreakers and similar articles, knitted or crocheted, other than those of heading 6104"
+    gender: women
+  - code: "6103"
+    description: "Men's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls, breeches and shorts (other than swimwear), knitted or crocheted"
+    gender: men
+  - code: "6104"
+    description: "Women's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swimwear), knitted or crocheted"
+    gender: women
+  - code: "6105"
+    description: "Men's or boys' shirts, knitted or crocheted"
+    gender: men
+  - code: "6106"
+    description: "Women's or girls' blouses, shirts and shirt-blouses, knitted or crocheted"
+    gender: women
+  - code: "6107"
+    description: "Men's or boys' underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles, knitted or crocheted"
+    gender: men
+  - code: "6108"
+    description: "Women's or girls' slips, petticoats, briefs, panties, nightdresses, pajamas, negligees, bathrobes, dressing gowns and similar articles, knitted or crocheted"
+    gender: women
+  - code: "6109"
+    description: "T-shirts, singlets, tank tops and similar garments, knitted or crocheted"
+    gender: both
+  - code: "6110"
+    description: "Sweaters, pullovers, sweatshirts, waistcoats (vests) and similar articles, knitted or crocheted"
+    gender: both
+  - code: "6111"
+    description: "Babies' garments and clothing accessories, knitted or crocheted"
+    gender: both
+  - code: "6112"
+    description: "Track suits, ski-suits and swimwear, knitted or crocheted"
+    gender: both
+  - code: "6113"
+    description: "Garments, made up of knitted or crocheted fabrics of heading 5903, 5906 or 5907"
+    gender: both
+  - code: "6114"
+    description: "Other garments, knitted or crocheted"
+    gender: both
+  - code: "6115"
+    description: "Panty hose, tights, stockings, socks and other hosiery, including graduated compression hosiery (for example, stockings for varicose veins) and footwear without applied soles, knitted or crocheted"
+    gender: both
+  - code: "6116"
+    description: "Gloves, mittens and mitts, knitted or crocheted"
+    gender: both
+  - code: "6117"
+    description: "Other made up clothing accessories, knitted or crocheted; knitted or crocheted parts of garments or of clothing accessories"
+    gender: both
+
+attributes:
+  - id: garment_construction
+    question: "Is the item knitted or crocheted (not woven)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: chapter
+    required_for: ["6101-6117"]
+    extraction_hints: ["knit", "knitted", "crochet", "crocheted", "jersey", "rib", "cable knit", "loop", "stitch"]
+    source_text: >
+      Chapter 61: "Articles of apparel and clothing accessories, knitted or crocheted".
+      Chapter Note 1: "This chapter applies only to made up knitted or crocheted articles."
+    critical_note: "If NO, the item does NOT belong in Chapter 61. Redirect to Chapter 62 (woven) or other chapters."
+
+  - id: gender
+    question: "Who is this garment designed for — men/boys, women/girls, or both/unisex?"
+    type: enum
+    options:
+      - men_or_boys
+      - women_or_girls
+      - unisex
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6101", "6102", "6103", "6104", "6105", "6106", "6107", "6108"]
+    extraction_hints: ["men's", "women's", "boys'", "girls'", "unisex", "male", "female", "his", "her"]
+    source_text: >
+      Each heading 6101-6108 specifies "Men's or boys'" or "Women's or girls'".
+      Chapter Note 9: "Garments of this chapter designed for left over right closure at the front shall be
+      regarded as men's or boys' garments, and those designed for right over left closure at the front as
+      women's or girls' garments. Garments which cannot be identified as either men's or boys' garments or
+      as women's or girls' garments are to be classified in the headings covering women's or girls' garments."
+    determination_rules:
+      - "Left-over-right front closure => men's/boys'"
+      - "Right-over-left front closure => women's/girls'"
+      - "Cannot determine gender => classify as women's/girls' (Note 9 fallback)"
+      - "Unisex sizing without gender-specific features => women's heading per Note 9"
+
+  - id: age_size
+    question: "What age or size is this garment for? Is it for a baby (body height 86 cm / 34 inches or less), a child, or an adult?"
+    type: enum
+    options:
+      - baby_up_to_86cm
+      - child
+      - adult
+      - not_applicable
+    cost: 2
+    discriminates_at: heading
+    required_for: ["6101-6117"]
+    extraction_hints: ["baby", "infant", "toddler", "6 months", "12 months", "18 months", "24 months", "2T", "3T", "4T", "newborn", "onesie", "bodysuit"]
+    source_text: >
+      Chapter Note 6(a): "The expression 'babies' garments and clothing accessories' means articles for
+      young children of a body height not exceeding 86 centimeters."
+      Note 6(b): "Articles which are, prima facie, classifiable both in heading 6111 and in other headings
+      of this chapter are to be classified in heading 6111."
+    critical_note: >
+      If baby_up_to_86cm, ALWAYS go to heading 6111 regardless of garment type (suits, dresses, etc.).
+      Heading 6111 takes precedence over all other Chapter 61 headings for baby garments.
+
+  - id: garment_category
+    question: "What type of garment is this? Select the best match."
+    type: enum
+    options:
+      - overcoat_anorak_windbreaker
+      - suit_or_ensemble
+      - suit_type_jacket_or_blazer
+      - dress
+      - skirt_or_divided_skirt
+      - trousers_or_overalls_or_breeches
+      - shorts
+      - shirt_or_blouse
+      - t_shirt_singlet_tank_top
+      - sweater_pullover_sweatshirt_vest
+      - underwear_briefs_panties
+      - nightwear_pajamas_nightshirt_negligee_robe
+      - track_suit_ski_suit
+      - swimwear
+      - hosiery_sock_tight_stocking
+      - glove_mitten_mitt
+      - neckwear_scarf_tie_shawl
+      - other_clothing_accessory
+      - other_garment
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6101-6117"]
+    extraction_hints: [garment-specific keywords from product description]
+    source_text: "Headings 6101-6117 article descriptions"
+    mapping_to_headings:
+      overcoat_anorak_windbreaker: "6101 (men) or 6102 (women)"
+      suit_or_ensemble: "6103 (men) or 6104 (women)"
+      suit_type_jacket_or_blazer: "6103 (men) or 6104 (women)"
+      dress: "6104 (women only)"
+      skirt_or_divided_skirt: "6104 (women only)"
+      trousers_or_overalls_or_breeches: "6103 (men) or 6104 (women)"
+      shorts: "6103 (men) or 6104 (women); if swimwear => 6112"
+      shirt_or_blouse: "6105 (men) or 6106 (women)"
+      t_shirt_singlet_tank_top: "6109"
+      sweater_pullover_sweatshirt_vest: "6110"
+      underwear_briefs_panties: "6107 (men) or 6108 (women)"
+      nightwear_pajamas_nightshirt_negligee_robe: "6107 (men) or 6108 (women)"
+      track_suit_ski_suit: "6112"
+      swimwear: "6112"
+      hosiery_sock_tight_stocking: "6115"
+      glove_mitten_mitt: "6116"
+      neckwear_scarf_tie_shawl: "6117"
+      other_clothing_accessory: "6117"
+      other_garment: "6114"
+
+  - id: suit_ensemble_criteria
+    question: "Is this garment part of a suit or ensemble — that is, sold as a matching set with other pieces made from identical fabric?"
+    type: enum
+    options:
+      - single_piece_not_set
+      - suit_set
+      - ensemble_set
+      - not_sure
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["6103", "6104"]
+    extraction_hints: ["suit", "ensemble", "set", "matching", "coordinated", "two-piece", "three-piece"]
+    source_text: >
+      Chapter Note 3(a): "The term 'suit' means a set of garments composed of two or three pieces made up,
+      in respect of their outer surface, in identical fabric..."
+      Note 3(b): "The term 'ensemble' means a set of garments (other than suits and articles of heading 6107,
+      6108 or 6109), composed of several pieces made up in identical fabric, put up for retail sale..."
+    criteria:
+      suit: "Two or three pieces, identical fabric outer surface, comprising suit coat/jacket + lower body garment. All components same fabric construction, color, composition, style, corresponding size."
+      ensemble: "Several pieces, identical fabric, put up for retail sale, comprising one upper body garment + one or two different lower body garments. All same fabric construction, style, color, composition, corresponding size. Does NOT apply to track suits or ski-suits of 6112."
+
+  - id: sleeve_type
+    question: "What kind of sleeves does this garment have — long sleeves, short sleeves, sleeveless, or is it a vest/tank style?"
+    type: enum
+    options:
+      - long_sleeves
+      - short_sleeves
+      - sleeveless
+      - tank_or_vest_style
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6105", "6106", "6109", "6110"]
+    extraction_hints: ["long sleeve", "short sleeve", "sleeveless", "tank", "vest", "cap sleeve", "3/4 sleeve"]
+    source_text: >
+      Chapter Note 4: "Heading 6105 does not cover sleeveless garments."
+      CROSS HQ 952370: "T-shirts do not have long sleeves." Long sleeves preclude 6109, push to 6110.
+      EN to 6109: "The term 'T-shirts' means lightweight knitted or crocheted garments of vest type."
+    classification_impact:
+      - "Sleeveless upper body garment with full front opening => 6106 (women) or 6114"
+      - "Sleeveless upper body garment, pullover style, no opening => 6110 (sweater/vest)"
+      - "Short sleeves, vest type, lightweight => 6109 (T-shirt)"
+      - "Long sleeves => NOT 6109; goes to 6110 (pullover/sweater) or 6105/6106 (shirt/blouse)"
+
+  - id: shirt_style_features
+    question: "Does this upper-body garment have a full or partial front opening starting at the neckline, and/or a collar?"
+    type: enum
+    options:
+      - full_or_partial_front_opening_with_collar
+      - pullover_no_opening
+      - opening_but_no_collar
+    cost: 2
+    discriminates_at: heading
+    required_for: ["6105", "6106", "6109", "6110"]
+    extraction_hints: ["button", "zipper", "henley", "polo collar", "crew neck", "v-neck", "turtleneck", "cardigan"]
+    source_text: >
+      Chapter Note 4: "'Shirts' and 'shirt-blouses' are garments designed to cover the upper part of the body,
+      having long or short sleeves and a full or partial opening starting at the neckline. 'Blouses' are
+      loose-fitting garments also designed to cover the upper part of the body but may be sleeveless and
+      with or without an opening at the neckline. 'Shirts', 'shirt-blouses' and 'blouses' may also have a collar."
+    classification_impact:
+      - "Full/partial opening at neckline + collar => 6105 (men) or 6106 (women)"
+      - "Pullover, no opening (or only small neck opening) => 6109 if lightweight vest-type, or 6110 if sweater"
+
+  - id: neck_closing_features
+    question: "Does the garment have any of these features at the bottom or neck: drawstring, ribbed waistband, pockets below the waist, or other tightening means?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6105", "6106", "6109", "6110"]
+    extraction_hints: ["drawstring", "ribbed waist", "ribbed cuff", "kangaroo pocket", "side pocket", "hem"]
+    source_text: >
+      Chapter Note 4: "Headings 6105 and 6106 do not cover garments with pockets below the waist, with a
+      ribbed waistband or other means of tightening at the bottom of the garment, or garments having an
+      average of less than 10 stitches per linear centimeter in each direction counted on an area measuring
+      at least 10 cm by 10 cm."
+      Chapter Note 5: "Heading 6109 does not cover garments with a drawstring, ribbed waistband or other
+      means of tightening at the bottom of the garment."
+    classification_impact: >
+      If YES (has these features): Cannot be 6105, 6106, or 6109. Goes to 6110 (sweater/pullover) or 6114.
+
+  - id: stitch_density
+    question: "If this is a sweater-like garment, how many stitches are there per 2 centimeters? (This determines if it's statistically a 'sweater'.)"
+    type: number
+    cost: 5
+    discriminates_at: statistical_suffix
+    required_for: ["6110"]
+    extraction_hints: ["gauge", "stitch count", "fine gauge", "heavy knit"]
+    source_text: >
+      Chapter 61 Statistical Note 3: "For purposes of this chapter, statistical provisions for sweaters
+      include garments, whether or not known as pullovers, vests or cardigans, the outer surfaces of which
+      are constructed essentially with 9 or fewer stitches per 2 centimeters measured in the direction the
+      stitches are formed, in each direction counted on an area measuring at least 10 cm by 10 cm."
+    threshold: 9
+    note: >
+      9 or fewer stitches per 2cm => classified as sweater for statistical purposes.
+      More than 9 stitches per 2cm => NOT a sweater per statistical note, may affect 10-digit classification.
+      This typically requires laboratory testing.
+
+  - id: fiber_composition
+    question: "What is the fiber composition by weight? List each fiber type and its approximate percentage."
+    type: composition_map
+    cost: 3
+    discriminates_at: subheading
+    required_for: ["6101-6117"]
+    extraction_hints: ["cotton", "polyester", "wool", "nylon", "spandex", "elastane", "acrylic", "silk", "rayon", "viscose", "modal", "cashmere", "angora", "linen"]
+    source_text: >
+      Subheadings throughout Chapter 61 split by "Of cotton", "Of wool or fine animal hair",
+      "Of man-made fibers" (synthetic), "Of artificial fibers", "Of silk or silk waste",
+      "Of other textile materials".
+    composition_categories:
+      - cotton
+      - wool_or_fine_animal_hair
+      - synthetic_fibers  # nylon, polyester, acrylic, spandex, etc.
+      - artificial_fibers  # rayon, viscose, modal, etc.
+      - silk_or_silk_waste
+      - other_textile_materials
+    critical_thresholds:
+      - threshold: "23_percent_wool"
+        description: "23% or more by weight of wool or fine animal hair"
+        impact: "Triggers special subheadings in 6101.30, 6102.30, 6103, 6104, 6110"
+      - threshold: "70_percent_silk"
+        description: "70% or more by weight of silk or silk waste"
+        impact: "Triggers special subheadings in 6101.90, 6102.90, 6103.39, 6104.19, 6104.49, 6114.90"
+      - threshold: "25_percent_leather"
+        description: "25% or more by weight of leather"
+        impact: "Triggers special subheadings 6101.30.10, 6102.30.05"
+      - threshold: "36_percent_wool"
+        description: "36% or more by weight of wool or fine animal hair"
+        impact: "May affect quota/category assignment for trade agreement purposes"
+
+  - id: hosiery_type
+    question: "What type of hosiery is this?"
+    type: enum
+    options:
+      - graduated_compression_medical
+      - panty_hose
+      - tights
+      - stockings_thigh_high
+      - socks
+      - footwear_without_applied_soles
+      - other_hosiery
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6115"]
+    extraction_hints: ["compression", "pantyhose", "tights", "stockings", "socks", "sock", "knee high", "thigh high", "leggings"]
+    source_text: "Heading 6115 article description"
+    note: >
+      Graduated compression hosiery (for varicose veins) gets special subheading 6115.10.
+      Footwear without applied soles is also classified in 6115.
+
+  - id: track_or_ski_suit
+    question: "Is this a track suit, ski suit, or swimwear?"
+    type: enum
+    options:
+      - track_suit
+      - ski_suit
+      - swimwear
+      - none_of_these
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6103", "6104", "6112"]
+    extraction_hints: ["track suit", "warm-up suit", "jogging suit", "ski suit", "swim", "bathing suit", "trunks", "bikini"]
+    source_text: >
+      Chapter Note 7: "'Ski-suits', means garments or sets of garments which, by their general appearance
+      and texture, are identifiable as intended to be worn principally for skiing."
+      Note 3(b): "The term 'ensemble' does not apply to track suits or ski-suits of heading 6112."
+
+  - id: glove_coating
+    question: "Are the gloves impregnated, coated, covered or laminated with plastics or rubber?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6116"]
+    extraction_hints: ["coated", "rubberized", "waterproof", "latex", "nitrile", "pvc"]
+    source_text: "Heading 6116 splits by coating treatment"
+
+  - id: glove_use_type
+    question: "Are these gloves specially designed for sports (including ski, snowmobile, ice hockey, field hockey)?"
+    type: enum
+    options:
+      - sports_specially_designed
+      - ice_hockey
+      - field_hockey
+      - general_purpose
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6116"]
+    extraction_hints: ["ski glove", "sports glove", "hockey", "baseball", "golf", "cycling"]
+    source_text: "6116 subheadings differentiate sports gloves from general gloves"
+
+  - id: has_fourchette
+    question: "Do the gloves have fourchettes (the V-shaped or triangular pieces of fabric sewn between the fingers)?"
+    type: boolean
+    options: [yes, no]
+    cost: 3
+    discriminates_at: statistical_suffix
+    required_for: ["6116"]
+    extraction_hints: ["fourchette", "gunn cut", "clute pattern"]
+    source_text: "6116.92 subheadings split by presence of fourchettes"
+
+  - id: is_ski_jacket
+    question: "Is this an anorak, windbreaker, or ski-jacket style garment identifiable as intended for skiing?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6101", "6102", "6103", "6104", "6112"]
+    extraction_hints: ["ski", "anorak", "windbreaker", "waterproof", "insulated jacket"]
+    source_text: >
+      6101/6102: "anoraks (including ski-jackets), windbreakers and similar articles, other than those of heading 6103/6104"
+      If ski-jacket is part of a ski ensemble => may be 6112 instead.
+
+  - id: is_bib_and_brace_overall
+    question: "Is this garment a bib and brace overall (has a bib front with shoulder straps)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6103", "6104"]
+    extraction_hints: ["bib", "overall", "coverall", "dungaree", "shoulder strap"]
+    source_text: "6103/6104 separate 'bib and brace overalls' from trousers and shorts"
+
+  - id: neckwear_type
+    question: "What type of clothing accessory is this?"
+    type: enum
+    options:
+      - tie_or_bow_tie
+      - scarf_muffler_mantilla_veil
+      - shawl
+      - other_accessory
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6117"]
+    extraction_hints: ["tie", "scarf", "shawl", "muffler", "veil", "headband", "belt", "sash"]
+    source_text: "Heading 6117 splits by accessory type"
+
+  - id: fabric_special_treatment
+    question: "Is the fabric rubberized, impregnated, coated, covered, or laminated with plastics or rubber?"
+    type: boolean
+    options: [yes, no]
+    cost: 2
+    discriminates_at: heading
+    required_for: ["6113"]
+    extraction_hints: ["rubberized", "coated", "waterproof", "laminated", "PVC", "plastic coated"]
+    source_text: >
+      Heading 6113: "Garments, made up of knitted or crocheted fabrics of heading 5903, 5906 or 5907"
+      (rubberized textiles, knitted/crocheted fabrics coated with plastics/rubber).
+      If YES to coating AND fabric is of 5903/5906/5907 => 6113.
+
+  - id: is_garment_made_up
+    question: "Is this a finished garment (made up), not fabric in piece form?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: chapter
+    required_for: ["6101-6117"]
+    extraction_hints: ["finished", "made up", "sewn", "assembled", "garment"]
+    source_text: "Chapter Note 1: 'This chapter applies only to made up knitted or crocheted articles.'"
+    critical_note: "If fabric in piece form (not made up) => Chapter 60, not Chapter 61."
+
+  - id: front_closure_direction
+    question: "If the garment has a front opening (buttons, zipper), which side overlaps which — left over right, or right over left?"
+    type: enum
+    options:
+      - left_over_right
+      - right_over_left
+      - no_front_opening
+      - not_observable
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["6101", "6102", "6103", "6104", "6105", "6106"]
+    extraction_hints: ["buttons", "zipper", "front closure"]
+    source_text: >
+      Chapter Note 9: "Garments of this chapter designed for left over right closure at the front shall be
+      regarded as men's or boys' garments, and those designed for right over left closure at the front as
+      women's or girls' garments. These provisions do not apply where the cut of the garment clearly
+      indicates that it is designed for one or other of the sexes."
+
+  - id: is_metal_thread
+    question: "Is the garment made of or containing metal thread?"
+    type: boolean
+    options: [yes, no]
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["6101-6117"]
+    extraction_hints: ["metallic", "metal thread", "lurex", "gold thread", "silver thread"]
+    source_text: "Chapter Note 10: 'Articles of this chapter may be made of metal thread.'"
+
+bundles:
+  - name: basic_garment_classification
+    attributes:
+      - garment_construction
+      - is_garment_made_up
+      - age_size
+      - gender
+      - garment_category
+    trigger: "Always ask this bundle first for any apparel item. Determines the heading (6101-6117)."
+    order: 1
+
+  - name: fiber_composition_bundle
+    attributes:
+      - fiber_composition
+    trigger: "Ask after garment_category is determined, for ALL garments in Chapter 61. Determines subheading."
+    order: 2
+
+  - name: upper_body_details
+    attributes:
+      - sleeve_type
+      - shirt_style_features
+      - neck_closing_features
+      - stitch_density
+    trigger: "Ask when garment_category is t_shirt_singlet_tank_top, sweater_pullover_sweatshirt_vest, shirt_or_blouse, or could be any upper-body garment."
+    order: 3
+
+  - name: suit_ensemble_details
+    attributes:
+      - suit_ensemble_criteria
+      - is_bib_and_brace_overall
+    trigger: "Ask when garment_category is suit_or_ensemble, suit_type_jacket_or_blazer, trousers_or_overalls_or_breeches, or shorts."
+    order: 4
+
+  - name: bottom_garment_details
+    attributes:
+      - is_bib_and_brace_overall
+    trigger: "Ask when garment_category is trousers_or_overalls_or_breeches or shorts."
+    order: 5
+
+  - name: hosiery_details
+    attributes:
+      - hosiery_type
+    trigger: "Ask when garment_category is hosiery_sock_tight_stocking."
+    order: 6
+
+  - name: glove_details
+    attributes:
+      - glove_coating
+      - glove_use_type
+      - has_fourchette
+    trigger: "Ask when garment_category is glove_mitten_mitt."
+    order: 7
+
+  - name: special_fabric_details
+    attributes:
+      - fabric_special_treatment
+    trigger: "Ask when fabric appears coated, rubberized, or laminated."
+    order: 8
+
+  - name: neckwear_details
+    attributes:
+      - neckwear_type
+    trigger: "Ask when garment_category is neckwear_scarf_tie_shawl or other_clothing_accessory."
+    order: 9
+
+  - name: track_ski_swim_details
+    attributes:
+      - track_or_ski_suit
+    trigger: "Ask when garment could be athletic wear or swimwear."
+    order: 10

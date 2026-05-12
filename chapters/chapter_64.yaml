@@ -1,0 +1,291 @@
+chapter: 64
+chapter_title: "Footwear, gaiters and the like; parts of such articles"
+hts_revision: "2026 HTS Revision 7"
+hts_revision_date: "2026-02-20"
+section: "XII"
+section_title: "Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial Flowers; Articles of Human Hair"
+
+chapter_notes_summary: >
+  Chapter 64 does not cover disposable foot coverings of flimsy material (classified by constituent material),
+  footwear of textile material without applied outer soles (Section XI), worn footwear (6309), orthopedic
+  footwear (9021), or toy footwear with skates (chapter 95). Note 3 defines "rubber," "plastics," and
+  "leather" for this chapter — including woven fabrics with a visible external layer of rubber/plastics.
+  Note 4 establishes that upper material is determined by greatest external surface area (ignoring accessories),
+  and outer sole material by greatest ground-contact surface area. Additional U.S. Note 1 defines
+  "welt footwear" and specifies that "footwear for men, youths and boys" covers American youths' size 11-1/2
+  and larger for males, excluding unisex footwear.
+
+subheading_note_1: >
+  "Sports footwear" applies only to: (a) Footwear designed for sporting activity with provision for
+  spikes/sprigs/cleats/etc.; (b) Skating boots, ski-boots, cross-country ski footwear, snowboard boots,
+  wrestling boots, boxing boots, and cycling shoes.
+
+exclusions:
+  - condition: "Disposable foot/shoe coverings of flimsy material (paper, plastic sheeting) without applied soles"
+    redirects_to: "Classified by constituent material (Chapter 39, 48, etc.)"
+  - condition: "Footwear of textile material without an outer sole glued, sewn or affixed to the upper"
+    redirects_to: "Section XI (textile chapters)"
+  - condition: "Worn footwear"
+    redirects_to: "6309"
+  - condition: "Orthopedic footwear or appliances"
+    redirects_to: "9021"
+  - condition: "Toy footwear or skating boots with ice/roller skates attached; shin-guards"
+    redirects_to: "Chapter 95"
+  - condition: "Parts other than those of heading 6406 (pegs, protectors, eyelets, hooks, buckles, ornaments, braid, laces, etc.)"
+    redirects_to: "Appropriate headings (e.g., 9606 for buttons)"
+
+headings:
+  - code: "6401"
+    description: "Footwear incorporating a protective metal toe-cap"
+  - code: "6402"
+    description: "Other footwear with outer soles and uppers of rubber or plastics"
+  - code: "6403"
+    description: "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of leather"
+  - code: "6404"
+    description: "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of textile materials"
+  - code: "6405"
+    description: "Other footwear"
+  - code: "6406"
+    description: "Parts of footwear (including uppers whether or not attached to soles other than outer soles); removable insoles, heel cushions and similar articles; gaiters, leggings and similar articles, and parts thereof"
+
+attributes:
+  - id: is_complete_footwear
+    question: "Is this a complete article of footwear (not just parts like uppers, soles, laces, or gaiters)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6401-6406"]
+    extraction_hints: ["shoe", "boot", "sandal", "slipper", "sneaker", "footwear"]
+    source_text: >
+      Heading 6406 covers "Parts of footwear" including uppers, removable insoles, heel cushions,
+      gaiters, leggings. If the item is NOT complete wearable footwear, go to 6406.
+    critical_note: "If NO (parts only) => 6406. If YES (complete footwear) => continue to 6401-6405."
+
+  - id: protective_metal_toe_cap
+    question: "Does the footwear incorporate a protective metal toe-cap (steel toe, safety toe, reinforced toe)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6401-6405"]
+    extraction_hints: ["steel toe", "safety toe", "composite toe", "metal toe", "protective toe", "work boot", "safety boot"]
+    source_text: "Heading 6401: 'Footwear incorporating a protective metal toe-cap'"
+    critical_note: "If YES => 6401 immediately. This takes precedence over all other footwear classifications."
+
+  - id: upper_material
+    question: "What is the main material of the upper (the part that covers the top of the foot)? Ignore accessories like buckles, tabs, or ornamentation."
+    type: enum
+    options:
+      - rubber
+      - plastics
+      - leather
+      - composition_leather
+      - textile_materials
+      - other_materials
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6401-6405"]
+    extraction_hints: ["leather upper", "canvas upper", "mesh upper", "synthetic upper", "knit upper", "rubber upper", "plastic upper", "textile upper"]
+    source_text: >
+      Chapter Note 4(a): "The material of the upper shall be taken to be the constituent material having
+      the greatest external surface area, no account being taken of accessories or reinforcements such as
+      ankle patches, edging, ornamentation, buckles, tabs, eyelet stays or similar attachments."
+      Headings split by upper material: 6402 (rubber/plastics), 6403 (leather), 6404 (textile), 6405 (other).
+    how_to_determine: >
+      Look at what covers the largest surface area on the outside of the upper. A shoe with leather
+      covering most of the upper but textile tongue/lining is still "leather" for tariff purposes.
+
+  - id: outer_sole_material
+    question: "What is the main material of the outer sole (the part that contacts the ground)? Ignore spikes, bars, nails, or protectors."
+    type: enum
+    options:
+      - rubber
+      - plastics
+      - leather
+      - composition_leather
+      - textile_materials
+      - other_materials
+      - not_applicable_parts_only
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6401-6405"]
+    extraction_hints: ["rubber sole", "leather sole", "crepe sole", "EVA sole", "TPR sole", "PU sole", "synthetic sole"]
+    source_text: >
+      Chapter Note 4(b): "The constituent material of the outer sole shall be taken to be the material
+      having the greatest surface area in contact with the ground, no account being taken of accessories
+      or reinforcements such as spikes, bars, nails, protectors or similar attachments."
+    how_to_determine: >
+      Look at the bottom of the shoe. Rubber soles are flexible and grippy. Leather soles are smooth
+      and stiff. EVA/TPU/PU are types of plastic. "Crepe" is a type of crude natural rubber.
+
+  - id: sports_footwear_type
+    question: "Is this sports footwear designed for a specific sporting activity with spikes, cleats, sprigs, or provision for attaching them?"
+    type: enum
+    options:
+      - ski_boots_cross_country_snowboard
+      - other_sports_with_spikes_cleats
+      - tennis_basketball_gym_training_shoes
+      - general_sports_footwear
+      - not_sports_footwear
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6402", "6403", "6404"]
+    extraction_hints: ["ski boot", "snowboard boot", "cleats", "spikes", "soccer", "football", "baseball", "golf", "basketball", "tennis", "running", "training"]
+    source_text: >
+      Subheading Note 1: "'Sports footwear' applies only to: (a) Footwear designed for a sporting activity
+      and has, or has provision for the attachment of spikes, sprigs, cleats, stops, clips, bars or the like;
+      (b) Skating boots, ski-boots and cross-country ski footwear, snowboard boots, wrestling boots,
+      boxing boots and cycling shoes."
+    classification_impact: >
+      Ski/snowboard boots get specific subheadings (6402.12, 6403.12).
+      Tennis/basketball/gym/training shoes get specific subheadings (6404.11).
+      Other sports with cleats/spikes get sports subheadings.
+
+  - id: waterproof_footwear
+    question: "Is this waterproof footwear where the upper and sole are joined by stitching, nailing, gluing, etc. (not just water-resistant)?"
+    type: boolean
+    options: [yes, no]
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["6402", "6403", "6404"]
+    extraction_hints: ["waterproof", "gore-tex", "seam-sealed", "welded", "rubber boot", "rain boot", "wellingtons"]
+    source_text: >
+      6402.19 and 6403.19 include "waterproof footwear" as a specific subcategory.
+      The chapter text distinguishes waterproof from merely water-resistant.
+
+  - id: slipper_type
+    question: "Is this a slipper or house shoe?"
+    type: enum
+    options:
+      - bedroom_slippers
+      - other_footwear
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6402", "6403", "6404", "6405"]
+    extraction_hints: ["slipper", "house shoe", "moccasin", "scuff", "slide"]
+    source_text: >
+      6402.20, 6403.20, 6404.20, 6405.20 all specifically cover "slippers" and similar indoor footwear.
+
+  - id: footwear_size_gender
+    question: "What size and gender is this footwear for?"
+    type: enum
+    options:
+      - men_youths_boys_size_11_5_and_larger
+      - women_girls_children
+      - infants_american_size_3_and_under
+      - unisex_adult
+      - not_applicable
+    cost: 1
+    discriminates_at: statistical_suffix
+    required_for: ["6401-6405"]
+    extraction_hints: ["men's", "women's", "boys'", "girls'", "infant", "toddler", "unisex", "youth", "children's"]
+    source_text: >
+      Additional U.S. Note 1(b): "The term 'footwear for men, youths and boys' covers footwear of
+      American youths' size 11-1/2 and larger for males, and does not include footwear commonly worn
+      by both sexes."
+      6405.10: "footwear for infants" covers American infant sizes up to and including size 3.
+    note: >
+      Unisex adult footwear that is "commonly worn by both sexes" does NOT fall under men's/youths'/boys'
+      and should be classified under women's/girls' provisions per CBP practice.
+
+  - id: welt_construction
+    question: "Is this footwear constructed with a welt (a strip of material stitched around the edge joining the upper to the sole)?"
+    type: boolean
+    options: [yes, no]
+    cost: 3
+    discriminates_at: statistical_suffix
+    required_for: ["6403"]
+    extraction_hints: ["welt", "Goodyear welt", "Blake stitch", "handmade", "crafted"]
+    source_text: >
+      Additional U.S. Note 1(a): "The term 'welt footwear' means footwear constructed with a welt,
+      which extends around the edge of the tread portion of the sole, and in which the welt and shoe
+      upper are sewed to a lip on the surface of the insole, and the outsole of which is sewed or
+      cemented to the welt."
+
+  - id: house_slipper_style
+    question: "If this is a slipper, what is the upper material?"
+    type: enum
+    options:
+      - rubber_or_plastics
+      - leather
+      - textile_materials
+      - other_materials
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6402", "6403", "6404", "6405"]
+    extraction_hints: ["suede slipper", "felt slipper", "rubber slipper", "knit slipper"]
+    source_text: >
+      Slippers are separately provided for in subheadings 6402.20, 6403.20, 6404.20, and 6405.20
+      based on upper material.
+
+  - id: parts_type
+    question: "If these are parts of footwear (not complete shoes), what kind of parts?"
+    type: enum
+    options:
+      - uppers_and_parts_thereof
+      - outer_soles_and_heels_of_rubber_or_plastics
+      - outer_soles_and_heels_of_leather_or_composition_leather
+      - removable_insoles_heel_cushions
+      - gaiters_leggings_and_similar_articles
+      - parts_of_gaiters_leggings
+      - other_parts
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6406"]
+    extraction_hints: ["upper", "sole", "insole", "heel", "gaiter", "legging", "shank"]
+    source_text: "Heading 6406 article description"
+
+  - id: vamp_material
+    question: "For leather footwear (heading 6403), does the vamp (front part covering the toes and instep) have a specific construction — formed toe, open toe, or thong?"
+    type: enum
+    options:
+      - formed_toe_vamp
+      - open_toe_vamp
+      - thong_vamp
+      - not_applicable
+    cost: 3
+    discriminates_at: statistical_suffix
+    required_for: ["6403"]
+    extraction_hints: ["formed toe", "open toe", "thong", "flip-flop", "sandal"]
+    source_text: >
+      6403.40, 6403.51, 6403.59 make distinctions based on vamp/toe construction.
+      6403.91-99 differentiate by toe/heel type for subheading splits.
+
+bundles:
+  - name: footwear_basic_classification
+    attributes:
+      - is_complete_footwear
+      - protective_metal_toe_cap
+      - footwear_size_gender
+    trigger: "Always ask first for any footwear item"
+    order: 1
+
+  - name: footwear_materials
+    attributes:
+      - upper_material
+      - outer_sole_material
+    trigger: "Ask for all complete footwear (after confirming not 6406 and not 6401)"
+    order: 2
+
+  - name: footwear_type_details
+    attributes:
+      - sports_footwear_type
+      - waterproof_footwear
+      - slipper_type
+      - house_slipper_style
+    trigger: "Ask for all complete footwear after material determination"
+    order: 3
+
+  - name: leather_footwear_details
+    attributes:
+      - welt_construction
+      - vamp_material
+    trigger: "Ask when upper_material is leather (heading 6403)"
+    order: 4
+
+  - name: parts_classification
+    attributes:
+      - parts_type
+    trigger: "Ask only when is_complete_footwear is NO (parts of footwear)"
+    order: 5

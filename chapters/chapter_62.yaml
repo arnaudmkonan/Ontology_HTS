@@ -1,0 +1,353 @@
+chapter: 62
+chapter_title: "Articles of apparel and clothing accessories, not knitted or crocheted"
+hts_revision: "2026 HTS Revision 7"
+hts_revision_date: "2026-02-20"
+section: "XI"
+section_title: "Textiles and Textile Articles"
+
+chapter_notes_summary: >
+  Chapter 62 covers woven (not knitted or crocheted) apparel. It mirrors Chapter 61 in structure
+  but applies to non-knit garments. Chapter Note 3 defines "suit" and "ensemble" identically to
+  Chapter 61 Note 3. Note 4 defines "shirts" and "blouses" — garments designed to cover the upper
+  part of the body with long or short sleeves and a full or partial opening starting at the neckline.
+  Note 5: "shirts" and "blouses" may include pockets below the waist, but excludes garments with
+  a ribbed waistband or other means of tightening. Note 6: "ski-suits" defined identically to Ch 61.
+  Note 7: Garments prima facie classifiable in both 6213 and other headings go to 6213 (excluding 6209).
+  Note 8: Left-over-right closure = men's/boys'; right-over-left = women's/girls'. Garments of
+  undetermined gender go to women's/girls' headings.
+
+exclusions:
+  - condition: "Knitted or crocheted apparel"
+    redirects_to: "Chapter 61"
+    note: "Chapter 62 applies ONLY to woven (not knitted) articles"
+  - condition: "Brassieres, girdles, corsets, braces, suspenders, garters"
+    redirects_to: "6212"
+  - condition: "Worn clothing or other worn articles"
+    redirects_to: "6309"
+  - condition: "Orthopedic appliances, surgical belts, trusses"
+    redirects_to: "9021"
+  - condition: "Imitation jewelry"
+    redirects_to: "7117"
+
+headings:
+  - code: "6201"
+    description: "Men's or boys' overcoats, carcoats, capes, cloaks, anoraks (including ski-jackets), windbreakers and similar articles (including padded, sleeveless jackets), other than those of heading 6203"
+    gender: men
+  - code: "6202"
+    description: "Women's or girls' overcoats, carcoats, capes, cloaks, anoraks (including ski-jackets), windbreakers and similar articles (including padded, sleeveless jackets), other than those of heading 6204"
+    gender: women
+  - code: "6203"
+    description: "Men's or boys' suits, ensembles, suit-type jackets, blazers, trousers, bib and brace overalls, breeches and shorts (other than swimwear)"
+    gender: men
+  - code: "6204"
+    description: "Women's or girls' suits, ensembles, suit-type jackets, blazers, dresses, skirts, divided skirts, trousers, bib and brace overalls, breeches and shorts (other than swimwear)"
+    gender: women
+  - code: "6205"
+    description: "Men's or boys' shirts"
+    gender: men
+  - code: "6206"
+    description: "Women's or girls' blouses, shirts and shirt-blouses"
+    gender: women
+  - code: "6207"
+    description: "Men's or boys' singlets and other undershirts, underpants, briefs, nightshirts, pajamas, bathrobes, dressing gowns and similar articles"
+    gender: men
+  - code: "6208"
+    description: "Women's or girls' singlets and other undershirts, slips, petticoats, briefs, panties, nightdresses, pajamas, negligees, bathrobes, dressing gowns and similar articles"
+    gender: women
+  - code: "6209"
+    description: "Babies' garments and clothing accessories"
+    gender: both
+  - code: "6210"
+    description: "Garments, made up of fabrics of heading 5602 or 5603, of other fabrics impregnated, coated, covered or laminated with plastics or rubber, of nonwovens, or of fabrics of heading 5903, 5906 or 5907"
+    gender: both
+  - code: "6211"
+    description: "Track suits, ski suits and swimwear; other garments"
+    gender: both
+  - code: "6212"
+    description: "Brassieres, girdles, corsets, braces, suspenders, garters and similar articles and parts thereof, whether or not knitted or crocheted"
+    gender: both
+  - code: "6213"
+    description: "Handkerchiefs"
+    gender: both
+  - code: "6214"
+    description: "Shawls, scarves, mufflers, mantillas, veils and the like"
+    gender: both
+  - code: "6215"
+    description: "Ties, bow ties and cravats"
+    gender: both
+  - code: "6216"
+    description: "Gloves, mittens and mitts"
+    gender: both
+  - code: "6217"
+    description: "Other made up clothing accessories; parts of garments or of clothing accessories, other than those of heading 6212"
+    gender: both
+
+attributes:
+  - id: garment_construction
+    question: "Is the item made of woven fabric (not knitted or crocheted)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: chapter
+    required_for: ["6201-6217"]
+    extraction_hints: ["woven", "non-stretch", "twill", "poplin", "oxford", "broadcloth", "denim", "flannel", "chambray", "gabardine"]
+    source_text: >
+      Chapter 62 title: "Articles of apparel and clothing accessories, not knitted or crocheted"
+    critical_note: "If NO (knitted/crocheted) => Chapter 61, not Chapter 62."
+
+  - id: age_size
+    question: "What age or size is this garment for — baby (body height 86 cm or less), child, or adult?"
+    type: enum
+    options:
+      - baby_up_to_86cm
+      - child
+      - adult
+    cost: 2
+    discriminates_at: heading
+    required_for: ["6201-6217"]
+    extraction_hints: ["baby", "infant", "toddler", "6 months", "12 months", "18 months", "24 months", "2T", "3T", "4T", "newborn"]
+    source_text: >
+      Chapter 62 Note: "The expression 'babies' garments and clothing accessories' means articles for
+      young children of a body height not exceeding 86 centimeters." Note 7(b): Articles prima facie
+      classifiable in both 6209 and other headings go to 6209.
+    critical_note: "If baby_up_to_86cm => 6209 takes precedence over all other Chapter 62 headings."
+
+  - id: gender
+    question: "Who is this garment designed for — men/boys, women/girls, or unisex?"
+    type: enum
+    options:
+      - men_or_boys
+      - women_or_girls
+      - unisex
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6201", "6202", "6203", "6204", "6205", "6206", "6207", "6208"]
+    extraction_hints: ["men's", "women's", "boys'", "girls'", "unisex", "male", "female"]
+    source_text: >
+      Chapter Note 8: "Garments of this chapter designed for left over right closure at the front shall
+      be regarded as men's or boys' garments, and those designed for right over left closure at the front
+      as women's or girls' garments. Garments which cannot be identified as either men's or boys'
+      garments or as women's or girls' garments are to be classified in the headings covering women's
+      or girls' garments."
+
+  - id: garment_category
+    question: "What type of garment is this?"
+    type: enum
+    options:
+      - overcoat_anorak_windbreaker_padded_jacket
+      - suit_or_ensemble
+      - suit_type_jacket_or_blazer
+      - dress
+      - skirt_or_divided_skirt
+      - trousers_or_overalls_or_breeches
+      - shorts
+      - shirt_or_blouse
+      - underwear_briefs_panties_singlet
+      - nightwear_pajamas_nightshirt_negligee_robe
+      - track_suit_ski_suit
+      - swimwear
+      - brassiere_girdle_corset_braces_suspenders_garter
+      - handkerchief
+      - neckwear_tie_bow_tie_cravat
+      - shawl_scarf_muffler_veil
+      - glove_mitten_mitt
+      - other_garment_or_accessory
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6201-6217"]
+    extraction_hints: [garment-specific keywords from product description]
+    source_text: "Headings 6201-6217 article descriptions"
+    mapping_to_headings:
+      overcoat_anorak_windbreaker_padded_jacket: "6201 (men) or 6202 (women)"
+      suit_or_ensemble: "6203 (men) or 6204 (women)"
+      suit_type_jacket_or_blazer: "6203 (men) or 6204 (women)"
+      dress: "6204 (women)"
+      skirt_or_divided_skirt: "6204 (women)"
+      trousers_or_overalls_or_breeches: "6203 (men) or 6204 (women)"
+      shorts: "6203 (men) or 6204 (women)"
+      shirt_or_blouse: "6205 (men) or 6206 (women)"
+      underwear_briefs_panties_singlet: "6207 (men) or 6208 (women)"
+      nightwear_pajamas_nightshirt_negligee_robe: "6207 (men) or 6208 (women)"
+      track_suit_ski_suit: "6211"
+      swimwear: "6211"
+      brassiere_girdle_corset_braces_suspenders_garter: "6212"
+      handkerchief: "6213"
+      neckwear_tie_bow_tie_cravat: "6215"
+      shawl_scarf_muffler_veil: "6214"
+      glove_mitten_mitt: "6216"
+      other_garment_or_accessory: "6211 (other garments) or 6217 (other accessories)"
+
+  - id: fiber_composition
+    question: "What is the fiber composition by weight? List each fiber and its approximate percentage."
+    type: composition_map
+    cost: 3
+    discriminates_at: subheading
+    required_for: ["6201-6217"]
+    extraction_hints: ["cotton", "polyester", "wool", "nylon", "silk", "linen", "rayon", "spandex", "viscose", "acrylic", "modal"]
+    source_text: >
+      Subheadings split by "Of wool or fine animal hair", "Of cotton", "Of synthetic fibers",
+      "Of artificial fibers", "Of silk or silk waste", "Of other textile materials".
+
+  - id: suit_ensemble_criteria
+    question: "Is this garment part of a suit or ensemble — sold as a matching set with other pieces made from identical fabric?"
+    type: enum
+    options:
+      - single_piece
+      - suit_set
+      - ensemble_set
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["6203", "6204"]
+    extraction_hints: ["suit", "ensemble", "set", "matching", "coordinated", "two-piece", "three-piece"]
+    source_text: >
+      Chapter Note 3: Same definitions as Chapter 61 Note 3.
+
+  - id: sleeve_type
+    question: "What kind of sleeves does this garment have — long sleeves, short sleeves, or sleeveless?"
+    type: enum
+    options:
+      - long_sleeves
+      - short_sleeves
+      - sleeveless
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6205", "6206"]
+    extraction_hints: ["long sleeve", "short sleeve", "sleeveless", "cap sleeve"]
+    source_text: >
+      Chapter Note 5: "Shirts" and "blouses" have long or short sleeves.
+      Sleeveless garments may fall under 6211 (other garments) or 6201/6202 (overcoats with sleeveless jackets).
+
+  - id: shirt_style
+    question: "Does the upper-body garment have a full or partial front opening starting at the neckline?"
+    type: enum
+    options:
+      - full_or_partial_front_opening
+      - pullover_no_opening
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6205", "6206"]
+    extraction_hints: ["button-front", "zip", "henley", "pullover", "crew neck", "turtleneck"]
+    source_text: >
+      Chapter Note 4: "'Shirts' and 'shirt-blouses' are garments designed to cover the upper part of the
+      body, having long or short sleeves and a full or partial opening starting at the neckline."
+
+  - id: fabric_special_treatment
+    question: "Is the fabric impregnated, coated, covered, or laminated with plastics or rubber?"
+    type: boolean
+    options: [yes, no]
+    cost: 2
+    discriminates_at: heading
+    required_for: ["6201-6217"]
+    extraction_hints: ["coated", "waterproof", "rain", "rubberized", "laminated", "PVC", "oilskin", "waxed"]
+    source_text: >
+      Heading 6210: "Garments, made up of fabrics of heading 5602 or 5603, of other fabrics impregnated,
+      coated, covered or laminated with plastics or rubber, of nonwovens, or of fabrics of heading 5903,
+      5906 or 5907."
+    critical_note: "If YES (coated/rubberized fabric) => 6210, NOT the 'natural' garment heading."
+
+  - id: is_padded_sleeveless_jacket
+    question: "Is this a padded, sleeveless jacket or vest (bodywarmer/gilet)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["6201", "6202"]
+    extraction_hints: ["padded vest", "bodywarmer", "gilet", "puffer vest", "quilted vest", "sleeveless jacket"]
+    source_text: >
+      6201/6202 include "padded, sleeveless jackets" explicitly in the heading text.
+
+  - id: brassiere_construction
+    question: "If this is a brassiere or girdle, does it contain lace, net, embroidery, or other ornamental work?"
+    type: boolean
+    options: [yes, no]
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["6212"]
+    extraction_hints: ["lace", "embroidered", "net", "ornamental"]
+    source_text: "6212 subheadings split by construction and decorative elements"
+
+  - id: handkerchief_size_material
+    question: "What material is the handkerchief made of?"
+    type: enum
+    options:
+      - cotton
+      - man_made_fibers
+      - silk_or_silk_waste
+      - other_textile_materials
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6213"]
+    extraction_hints: ["cotton handkerchief", "silk handkerchief", "linen handkerchief"]
+    source_text: "6213 subheadings split by fiber composition"
+
+  - id: front_closure_direction
+    question: "If the garment has a front opening, which side overlaps which — left over right, or right over left?"
+    type: enum
+    options:
+      - left_over_right
+      - right_over_left
+      - no_front_opening
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["6201", "6202", "6203", "6204", "6205", "6206"]
+    extraction_hints: ["buttons", "zipper", "front closure"]
+    source_text: "Chapter Note 8 (same as Chapter 61 Note 9)"
+
+  - id: swimwear_type
+    question: "If this is swimwear or athletic wear, what type?"
+    type: enum
+    options:
+      - men_or_boys_swimwear
+      - women_or_girls_swimwear
+      - track_suit
+      - ski_suit
+      - other_garment
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["6211"]
+    extraction_hints: ["swim trunks", "bikini", "one-piece swimsuit", "board shorts", "rash guard"]
+    source_text: "Heading 6211 covers track suits, ski suits, swimwear, and other garments"
+
+bundles:
+  - name: basic_woven_classification
+    attributes:
+      - garment_construction
+      - age_size
+      - gender
+      - garment_category
+    trigger: "Always ask first for any woven apparel item"
+    order: 1
+
+  - name: fiber_composition_bundle
+    attributes:
+      - fiber_composition
+    trigger: "After garment_category is determined"
+    order: 2
+
+  - name: shirt_blouse_details
+    attributes:
+      - sleeve_type
+      - shirt_style
+    trigger: "When garment_category is shirt_or_blouse"
+    order: 3
+
+  - name: suit_ensemble_details
+    attributes:
+      - suit_ensemble_criteria
+    trigger: "When garment_category is suit_or_ensemble or suit_type_jacket_or_blazer"
+    order: 4
+
+  - name: special_fabric_bundle
+    attributes:
+      - fabric_special_treatment
+      - is_padded_sleeveless_jacket
+    trigger: "When fabric appears coated, padded, or specially constructed"
+    order: 5
+
+  - name: specific_garment_details
+    attributes:
+      - brassiere_construction
+      - handkerchief_size_material
+      - swimwear_type
+    trigger: "When garment_category maps to 6211, 6212, or 6213"
+    order: 6

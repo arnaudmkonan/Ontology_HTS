@@ -1,0 +1,547 @@
+chapter: 84
+chapter_title: "Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof"
+hts_revision: "2026 HTS Revision 7"
+hts_revision_date: "2026-02-20"
+section: "XVI"
+section_title: "Machinery and Mechanical Appliances; Electrical Equipment; Parts Thereof; Sound Recorders and Reproducers, Television Image and Sound Recorders and Reproducers, and Parts and Accessories of Such Articles"
+
+chapter_notes_summary: >
+  Chapter 84 is the largest chapter in the HTS, covering all machinery and mechanical appliances.
+  Note 1 excludes: millstones/grinding wheels (6804), machines with electrical components that are
+  classifiable in 8501-8502 or 8517 when those are the principal function, hand-held power tools (8467),
+  and specific machinery for other chapters. Note 2 defines "parts" and "parts suitable for use solely
+  or principally with a particular machine." Note 3: A machine incorporating two or more machines is
+  classified as if it consisted of the component machine that performs the principal function (GRI 3(c)).
+  Note 4: Parts of general use (screws, nuts, bearings, etc.) go to their own headings even if suitable
+  for Chapter 84 machines. Note 5: Parts of machines of heading 8469-8472 (office machines) must be
+  suitable for use solely/principally with those machines. Note 9: Computer-based machines that perform
+  functions outside 8471 are classified in their respective headings.
+
+exclusions:
+  - condition: "Electrical motors, generators, transformers with those as principal function"
+    redirects_to: "8501-8502"
+  - condition: "Telephone sets, smartphones, routers, modems, networking equipment"
+    redirects_to: "8517"
+  - condition: "Hand-held power tools (electric drills, saws, sanders)"
+    redirects_to: "8467"
+  - condition: "Millstones, grinding wheels"
+    redirects_to: "6804"
+  - condition: "Parts of general use (screws, nuts, bolts, springs, bearings, gears)"
+    redirects_to: "Chapter 73, 84 (8482-8484), etc."
+
+headings:
+  - code: "8401"
+    description: "Nuclear reactors; fuel elements (cartridges), non-irradiated, for nuclear reactors; machinery and apparatus for isotopic separation"
+  - code: "8402"
+    description: "Steam or other vapor generating boilers (excluding central heating hot water boilers); super-heated water boilers"
+  - code: "8403"
+    description: "Central heating boilers (excluding those of 8402)"
+  - code: "8404"
+    description: "Auxiliary plant for use with boilers; condensers for steam or other vapor power units"
+  - code: "8405"
+    description: "Producer gas or water gas generators; acetylene gas generators"
+  - code: "8406"
+    description: "Steam turbines and other vapor turbines"
+  - code: "8407"
+    description: "Spark-ignition reciprocating or rotary internal combustion piston engines"
+  - code: "8408"
+    description: "Compression-ignition internal combustion piston engines (diesel/semi-diesel)"
+  - code: "8409"
+    description: "Parts suitable for use solely or principally with internal combustion piston engines"
+  - code: "8410"
+    description: "Hydraulic turbines, water wheels, and regulators"
+  - code: "8411"
+    description: "Turbojets, turbopropellers and other gas turbines"
+  - code: "8412"
+    description: "Other engines and motors (reaction engines, hydraulic power engines, pneumatic power engines)"
+  - code: "8413"
+    description: "Pumps for liquids, whether or not fitted with a measuring device; liquid elevators"
+  - code: "8414"
+    description: "Air or vacuum pumps, air or other gas compressors and fans; ventilating or recycling hoods; gas-tight biological safety cabinets"
+  - code: "8415"
+    description: "Air conditioning machines, comprising a motor-driven fan and elements for changing temperature and humidity"
+  - code: "8416"
+    description: "Furnace burners for liquid fuel, for pulverized solid fuel or for gas; mechanical stokers, grates, ash dischargers"
+  - code: "8417"
+    description: "Industrial or laboratory furnaces and ovens, including incinerators, non-electric"
+  - code: "8418"
+    description: "Refrigerators, freezers and other refrigerating or freezing equipment, electric or other; heat pumps"
+  - code: "8419"
+    description: "Machinery, plant or laboratory equipment for the treatment of materials by temperature change"
+  - code: "8420"
+    description: "Calendering or other rolling machines (other than for metals or glass) and cylinders therefor"
+  - code: "8421"
+    description: "Centrifuges, including centrifugal dryers; filtering or purifying machinery and apparatus for liquids or gases"
+  - code: "8422"
+    description: "Dishwashing machines; machinery for cleaning or drying bottles or other containers; filling, closing, sealing, capsuling or labeling machines"
+  - code: "8423"
+    description: "Weighing machinery (excluding balances of a sensitivity of 5 cg or better), including weight-operated counting or checking machines"
+  - code: "8424"
+    description: "Mechanical appliances for projecting, dispersing or spraying liquids or powders; fire extinguishers; steam or sand blasting machines"
+  - code: "8425"
+    description: "Pulley tackle and hoists (other than skip hoists); winches and capstans; jacks"
+  - code: "8426"
+    description: "Ships' derricks; cranes, including cable cranes; mobile lifting frames, straddle carriers and works trucks fitted with a crane"
+  - code: "8427"
+    description: "Fork-lift trucks; other works trucks fitted with lifting or handling equipment"
+  - code: "8428"
+    description: "Other lifting, handling, loading or unloading machinery (elevators, escalators, conveyors, teleferics)"
+  - code: "8429"
+    description: "Self-propelled bulldozers, angledozers, graders, levelers, scrapers, mechanical shovels, excavators, shovel loaders, tamping machines and road rollers"
+  - code: "8430"
+    description: "Other moving, grading, leveling, scraping, excavating, tamping, compacting or extracting machinery"
+  - code: "8431"
+    description: "Parts suitable for use solely or principally with the machinery of headings 8425 to 8430"
+  - code: "8432"
+    description: "Agricultural, horticultural or forestry machinery for soil preparation or cultivation; lawn or sports-ground rollers"
+  - code: "8433"
+    description: "Harvesting or threshing machinery; straw or fodder balers; grass or hay mowers; machines for cleaning, sorting or grading eggs, fruit or other agricultural produce"
+  - code: "8434"
+    description: "Milking machines and dairy machinery"
+  - code: "8435"
+    description: "Presses, crushers and similar machinery used in the manufacture of wine, cider, fruit juices or similar beverages"
+  - code: "8436"
+    description: "Other agricultural, horticultural, forestry, poultry-keeping or bee-keeping machinery"
+  - code: "8437"
+    description: "Machines for cleaning, sorting or grading seed, grain or dried leguminous vegetables"
+  - code: "8438"
+    description: "Machinery, not specified elsewhere, for the industrial preparation or manufacture of food or drink"
+  - code: "8439"
+    description: "Machinery for making pulp of fibrous cellulosic material or for making or finishing paper or paperboard"
+  - code: "8440"
+    description: "Bookbinding machinery, including book-sewing machines"
+  - code: "8441"
+    description: "Other machinery for making up paper pulp, paper or paperboard, including cutting machines of all kinds"
+  - code: "8442"
+    description: "Machinery, apparatus and equipment for type-founding or type-setting; printing machinery, machines for auxiliary use"
+  - code: "8443"
+    description: "Printing machinery used for printing by means of plates, cylinders and other printing components; other printers, copying machines and facsimile machines"
+  - code: "8444"
+    description: "Machines for extruding, drawing, texturing or cutting man-made textile materials"
+  - code: "8445"
+    description: "Machines for preparing textile fibers; spinning, doubling or twisting machines and other machinery for producing textile yarns"
+  - code: "8446"
+    description: "Weaving machines (looms)"
+  - code: "8447"
+    description: "Knitting machines, stitch-bonding machines and machines for making gimped yarn, tulle, lace, embroidery, trimmings, braid or net"
+  - code: "8448"
+    description: "Auxiliary machinery for use with machines of headings 8444-8447; parts and accessories suitable for use solely or principally with such machines"
+  - code: "8450"
+    description: "Household or laundry-type washing machines, including machines which both wash and dry"
+  - code: "8451"
+    description: "Machinery (excluding of heading 8450) for washing, cleaning, drying, bleaching, ironing, pressing, folding, finishing or impregnating textile yarns, fabrics or made up textile articles"
+  - code: "8452"
+    description: "Sewing machines (other than book-sewing machines); furniture specially designed for sewing machines; sewing machine needles"
+  - code: "8453"
+    description: "Machinery for preparing, tanning or working hides, skins or leather or for making or repairing footwear or other articles of hides, skins or leather"
+  - code: "8454"
+    description: "Converters, ladles, ingot molds and casting machines, of a kind used in metallurgy or in metal foundries"
+  - code: "8455"
+    description: "Metal-rolling mills and rolls therefor"
+  - code: "8456"
+    description: "Machine tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes"
+  - code: "8457"
+    description: "Machining centers, unit construction machines (single station) and multi-station transfer machines, for working metal"
+  - code: "8458"
+    description: "Lathes (including turning centers) for removing metal"
+  - code: "8459"
+    description: "Machine tools (including way-type unit head machines) for drilling, boring, milling, threading or tapping by removing metal"
+  - code: "8460"
+    description: "Machine tools for deburring, sharpening, grinding, honing, lapping, polishing or otherwise finishing metal or cermets by means of grinding stones, abrasives or polishing products"
+  - code: "8461"
+    description: "Machine tools for planing, shaping, slotting, broaching, gear cutting, gear grinding or gear finishing, sawing, cutting-off and other machine tools working by removing metal or cermets"
+  - code: "8462"
+    description: "Machine tools (including presses) for working metal by forging, hammering or die-stamping; bending, folding, straightening, flattening, shearing or punching metal"
+  - code: "8463"
+    description: "Other machine tools for working metal or cermets, without removing material"
+  - code: "8464"
+    description: "Machine tools for working stone, ceramics, concrete, asbestos-cement or like mineral materials or for cold working glass"
+  - code: "8465"
+    description: "Machine tools (including machines for nailing, stapling, glueing or otherwise assembling) for working wood, cork, bone, hard rubber, hard plastics or similar hard materials"
+  - code: "8466"
+    description: "Parts and accessories suitable for use solely or principally with the machines of headings 8456 to 8465, including work or tool holders, self-opening dieheads, dividing heads and other special attachments for machine tools"
+  - code: "8467"
+    description: "Tools for working in the hand, pneumatic, hydraulic or with self-contained electric or non-electric motor"
+  - code: "8468"
+    description: "Machinery and apparatus for soldering, brazing or welding, whether or not capable of cutting, hot sprays of metals or cermets"
+  - code: "8470"
+    description: "Calculating machines and pocket-size data recording, reproducing and displaying machines with calculating functions; accounting machines, postage-franking machines, ticket-issuing machines and similar machines"
+  - code: "8471"
+    description: "Automatic data processing machines and units thereof; magnetic or optical readers, machines for transcribing data onto data media in coded form and machines for processing such data, not elsewhere specified or included"
+  - code: "8472"
+    description: "Other office machines (for example, hectograph or stencil duplicating machines, addressing machines, automatic banknote dispensers, coin-sorting machines, pencil-sharpening machines, perforating or stapling machines)"
+  - code: "8473"
+    description: "Parts and accessories (other than covers, carrying cases and the like) suitable for use solely or principally with machines of headings 8470 to 8472"
+  - code: "8474"
+    description: "Machinery for sorting, screening, separating, washing, crushing, grinding, mixing or kneading earth, stone, ores or other mineral substances, in solid (including powder or paste) form"
+  - code: "8475"
+    description: "Machines for assembling electric or electronic lamps, tubes or flashbulbs, in glass envelopes; machines for manufacturing or hot working glass or glassware"
+  - code: "8476"
+    description: "Automatic goods-vending machines (for example, postage stamp, cigarette, food or beverage machines), including money-changing machines"
+  - code: "8477"
+    description: "Machinery for working rubber or plastics or for the manufacture of products from these materials, not specified elsewhere"
+  - code: "8478"
+    description: "Machinery for preparing or making up tobacco, not specified elsewhere"
+  - code: "8479"
+    description: "Machines and mechanical appliances having individual functions, not specified or included elsewhere"
+  - code: "8480"
+    description: "Molding boxes for metal foundry; mold bases; molds for metal, metal carbides, glass, mineral materials, rubber or plastics"
+  - code: "8481"
+    description: "Taps, cocks, valves and similar appliances for pipes, boiler shells, tanks, vats or the like, including pressure-reducing valves and thermostatically controlled valves"
+  - code: "8482"
+    description: "Ball or roller bearings"
+  - code: "8483"
+    description: "Transmission shafts (including cam shafts and crank shafts) and cranks; bearing housings and plain shaft bearings; gears and gearing; ball or roller screws; gear boxes and other speed changers"
+  - code: "8484"
+    description: "Gaskets and similar joints of metal sheeting combined with other material or of two or more layers of metal; sets or assortments of gaskets and similar joints"
+  - code: "8486"
+    description: "Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays"
+  - code: "8487"
+    description: "Machinery parts, not containing electrical connectors, insulators, coils, contacts or other electrical features, not specified or included elsewhere"
+
+attributes:
+  - id: is_complete_machine
+    question: "Is this a complete machine or apparatus (not just parts or accessories)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8401-8487"]
+    extraction_hints: ["machine", "unit", "equipment", "apparatus", "system"]
+    source_text: >
+      Headings 8409, 8431, 8466, 8473, 8484 cover parts. All other headings cover complete machines.
+      Chapter Note 2 defines "parts" as articles solely/principally used with a specific machine.
+    critical_note: "If NO (parts only) => identify the machine the part is for, then classify under
+      the parts heading for that machine group."
+
+  - id: machine_function_group
+    question: "What is the primary function of this machine?"
+    type: enum
+    options:
+      - power_generation_engine
+      - pumping_fluid_handling
+      - heating_cooling_ventilation_refrigeration
+      - lifting_handling_construction
+      - agriculture_food_processing
+      - textile_paper_printing
+      - metalworking_machine_tools
+      - woodworking_plastics_glassworking
+      - computing_data_processing_office
+      - other_industrial_or_laboratory
+      - not_sure
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8401-8487"]
+    extraction_hints: [function keywords from product description]
+    source_text: "Headings 8401-8487 organized by function group"
+    mapping_to_headings:
+      power_generation_engine: "8402-8412 (boilers, turbines, engines)"
+      pumping_fluid_handling: "8413-8414 (pumps, compressors, fans)"
+      heating_cooling_ventilation_refrigeration: "8415-8419 (AC, furnaces, refrigerators)"
+      lifting_handling_construction: "8425-8430 (cranes, forklifts, bulldozers)"
+      agriculture_food_processing: "8432-8438 (tractors, harvesters, food machinery)"
+      textile_paper_printing: "8442-8452 (printing, weaving, sewing, laundry)"
+      metalworking_machine_tools: "8454-8466 (rolling mills, lathes, presses)"
+      woodworking_plastics_glassworking: "8464-8467 (stone, wood, glass working)"
+      computing_data_processing_office: "8470-8473 (computers, printers, office machines)"
+      other_industrial_or_laboratory: "8474-8479 (mineral processing, vending, robots)"
+
+  - id: is_computer_or_printer
+    question: "Is this an automatic data processing machine (computer, laptop, tablet, server), a printer, copier, or scanner?"
+    type: enum
+    options:
+      - computer_laptop_tablet_server
+      - printer_copier_scanner_fax_mfd
+      - computer_part_accessory
+      - none_of_these
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8470-8473"]
+    extraction_hints: ["computer", "laptop", "desktop", "server", "tablet", "printer", "copier", "scanner", "fax", "monitor", "keyboard", "mouse", "hard drive", "RAM"]
+    source_text: >
+      8471: "Automatic data processing machines and units thereof" — includes computers,
+      laptops, tablets, servers. 8443: "Printing machinery" — includes printers, copiers, scanners.
+    classification_impact: >
+      Standalone computer => 8471. Printer/copier => 8443 (not 8471 unless it's a computer+printer combo).
+      Computer parts (motherboards, CPUs, RAM, SSDs) => 8473.
+
+  - id: is_portable_laptop
+    question: "For computers, is this a portable/laptop/tablet weighing not more than 10 kg, or a desktop/server?"
+    type: enum
+    options:
+      - portable_laptop_tablet_under_10kg
+      - desktop_workstation
+      - server_rackmount
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8471"]
+    extraction_hints: ["laptop", "notebook", "tablet", "2-in-1", "desktop", "tower", "server", "rack"]
+    source_text: "8471.30: portable computers <=10 kg; 8471.41: other incorporating CPU+input+output"
+
+  - id: refrigeration_type
+    question: "For refrigeration/freezing equipment, what type?"
+    type: enum
+    options:
+      - combined_refrigerator_freezer
+      - household_type_refrigerator
+      - household_type_freezer
+      - commercial_refrigeration_display
+      - heat_pump
+      - other_refrigeration
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8418"]
+    extraction_hints: ["fridge", "refrigerator", "freezer", "cooler", "display case", "heat pump", "chiller"]
+    source_text: "Heading 8418 article description and subheadings"
+
+  - id: pump_type
+    question: "For pumps, what type is this?"
+    type: enum
+    options:
+      - hand_pump
+      - fuel_lubricant_dispensing_pump
+      - concrete_pump
+      - water_pump
+      - submersible_pump
+      - air_or_vacuum_pump
+      - fan_ventilator_blower
+      - air_compressor
+      - other_pump_compressor
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8413", "8414"]
+    extraction_hints: ["pump", "compressor", "fan", "blower", "vacuum", "air pump", "water pump"]
+    source_text: "Headings 8413 and 8414 article descriptions"
+
+  - id: construction_equipment_type
+    question: "For construction/mining equipment, what type?"
+    type: enum
+    options:
+      - bulldozer_angledozer
+      - excavator_shovel_loader
+      - grader_scraper_road_roller
+      - forklift_works_truck
+      - crane_derrick
+      - pile_driver
+      - other_construction_mining
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8426-8430"]
+    extraction_hints: ["bulldozer", "excavator", "crane", "forklift", "loader", "grader", "roller"]
+    source_text: "Headings 8426-8430 article descriptions"
+
+  - id: domestic_appliance_type
+    question: "For household/domestic machines, what type?"
+    type: enum
+    options:
+      - washing_machine_dryer
+      - dishwasher
+      - sewing_machine
+      - vacuum_cleaner
+      - food_processor_mixer_blender
+      - other_domestic
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8450-8452", "8508-8509"]
+    extraction_hints: ["washing machine", "dishwasher", "sewing machine", "vacuum", "mixer", "blender"]
+    source_text: "Headings 8450, 8451, 8452, 8508, 8509"
+
+  - id: machine_tool_operation
+    question: "For machine tools, how do they remove or shape material?"
+    type: enum
+    options:
+      - cutting_removal_by_laser_ultrasonic_etc
+      - lathe_turning_center
+      - drilling_boring_milling
+      - grinding_polishing_finishing
+      - forging_stamping_bending_punching
+      - pressing_injection_molding
+      - other_machine_tool
+      - not_applicable
+    cost: 2
+    discriminates_at: heading
+    required_for: ["8456-8465"]
+    extraction_hints: ["CNC", "lathe", "mill", "drill", "press", "laser cutter", "grinder", "injection mold"]
+    source_text: "Headings 8456-8465 article descriptions"
+
+  - id: engine_type
+    question: "For engines, what type?"
+    type: enum
+    options:
+      - spark_ignition_gasoline
+      - compression_ignition_diesel
+      - turbojet_turboprop_gas_turbine
+      - outboard_marine
+      - aircraft_engine
+      - hydraulic_pneumatic
+      - other_engine
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8407-8412"]
+    extraction_hints: ["gasoline", "diesel", "jet", "turbine", "outboard", "engine", "motor"]
+    source_text: "Headings 8407-8412 article descriptions"
+
+  - id: is_part_accessory
+    question: "If this is a part or accessory, what machine is it designed for?"
+    type: enum
+    options:
+      - internal_combustion_engine_part
+      - lifting_handling_construction_part
+      - office_computer_printer_part
+      - machine_tool_part
+      - pump_compressor_part
+      - valve_fitting_pipe_part
+      - bearing_gear_transmission_part
+      - semiconductor_manufacturing_part
+      - other_part
+      - not_applicable_complete_machine
+    cost: 2
+    discriminates_at: heading
+    required_for: ["8409", "8431", "8466", "8473", "8482-8487"]
+    extraction_hints: ["part", "spare", "replacement", "component", "accessory", "kit"]
+    source_text: >
+      Chapter Note 2: "Parts which are suitable for use solely or principally with a particular machine
+      or with a number of machines of the same heading are to be classified with the machines of that
+      heading or in the appropriate parts heading."
+
+  - id: valve_type
+    question: "For valves and similar appliances, what type?"
+    type: enum
+    options:
+      - pressure_reducing_valve
+      - thermostatic_controlled_valve
+      - process_control_valve
+      - taps_cocks_for_sinks_baths
+      - safety_or_relief_valve
+      - other_valve
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8481"]
+    extraction_hints: ["valve", "tap", "faucet", "cock", "regulator", "solenoid valve"]
+    source_text: "Heading 8481 article description"
+
+  - id: semiconductor_wafer_equipment
+    question: "Is this machinery used solely or principally for manufacturing semiconductor boules, wafers, devices, ICs, or flat panel displays?"
+    type: boolean
+    options: [yes, no]
+    cost: 2
+    discriminates_at: heading
+    required_for: ["8486"]
+    extraction_hints: ["semiconductor", "wafer", "chip", "IC", "integrated circuit", "photolithography", "etching", "CVD", "PVD"]
+    source_text: >
+      8486: "Machines and apparatus of a kind used solely or principally for the manufacture of
+      semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat
+      panel displays."
+
+  - id: vending_machine_goods_type
+    question: "For vending machines, what type of goods does it dispense?"
+    type: enum
+    options:
+      - hot_beverages
+      - cold_beverages
+      - food_snacks
+      - cigarettes_tobacco
+      - postage_stamps
+      - other_goods
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8476"]
+    extraction_hints: ["vending", "dispenser", "coffee machine", "snack machine"]
+    source_text: "Heading 8476 article description"
+
+  - id: is_robot
+    question: "Is this an industrial robot or automated machine with articulated arms?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8479"]
+    extraction_hints: ["robot", "robotic arm", "articulated", "automated", "pick and place"]
+    source_text: >
+      Industrial robots are classified in 8479.50. Note: "Robot" means a machine designed to perform
+      tasks automatically with some degree of autonomy.
+
+  - id: plastics_rubber_machinery_type
+    question: "For machinery working rubber or plastics, what type?"
+    type: enum
+    options:
+      - injection_molding_machine
+      - extruder
+      - blow_molding_machine
+      - vacuum_forming_machine
+      - other_plastics_rubber_machine
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8477"]
+    extraction_hints: ["injection molder", "extruder", "blow mold", "thermoform", "vacuum form"]
+    source_text: "Heading 8477 article description"
+
+bundles:
+  - name: machinery_basic_classification
+    attributes:
+      - is_complete_machine
+      - is_part_accessory
+      - machine_function_group
+    trigger: "Always ask first for Chapter 84 items"
+    order: 1
+
+  - name: computer_office_bundle
+    attributes:
+      - is_computer_or_printer
+      - is_portable_laptop
+    trigger: "When machine_function_group is computing_data_processing_office"
+    order: 2
+
+  - name: power_engine_bundle
+    attributes:
+      - engine_type
+    trigger: "When machine_function_group is power_generation_engine"
+    order: 3
+
+  - name: pump_compressor_bundle
+    attributes:
+      - pump_type
+    trigger: "When machine_function_group is pumping_fluid_handling"
+    order: 4
+
+  - name: construction_bundle
+    attributes:
+      - construction_equipment_type
+    trigger: "When machine_function_group is lifting_handling_construction"
+    order: 5
+
+  - name: hvac_refrigeration_bundle
+    attributes:
+      - refrigeration_type
+    trigger: "When machine_function_group is heating_cooling_ventilation_refrigeration"
+    order: 6
+
+  - name: machine_tool_bundle
+    attributes:
+      - machine_tool_operation
+    trigger: "When machine_function_group is metalworking_machine_tools or woodworking_plastics_glassworking"
+    order: 7
+
+  - name: domestic_appliance_bundle
+    attributes:
+      - domestic_appliance_type
+    trigger: "For washing machines, dishwashers, sewing machines"
+    order: 8
+
+  - name: specialized_machinery_bundle
+    attributes:
+      - semiconductor_wafer_equipment
+      - vending_machine_goods_type
+      - is_robot
+      - plastics_rubber_machinery_type
+      - valve_type
+    trigger: "When machine_function_group is other_industrial_or_laboratory or heading is unclear"
+    order: 9

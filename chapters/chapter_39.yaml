@@ -1,0 +1,395 @@
+chapter: 39
+chapter_title: "Plastics and articles thereof"
+hts_revision: "2026 HTS Revision 7"
+hts_revision_date: "2026-02-20"
+section: "VII"
+section_title: "Plastics and articles thereof; rubber and articles thereof"
+
+chapter_notes_summary: >
+  Chapter 39 covers plastics (polymers and articles made thereof). Headings 3901-3914 cover polymers
+  in primary forms (resins, pellets, powders, dispersions). Headings 3915-3926 cover articles of plastics.
+  Note 1 excludes: semi-finished synthetic polymers of Chapter 27, surfactants of 3402, artificial waxes,
+  polysulfides of 4001, ion exchangers, and cellular plastics in specific forms. Notes 2-6 define
+  "polymers," "polymerization," "polycondensation," and "polyaddition." Note 8: Products of headings
+  3901-3914 may contain additives. Notes 9-10: Copolymers are classified by dominant monomer.
+  Additional U.S. Note 1: For heading 3920, "rigid" means having a flexural modulus of 700 MPa or more.
+
+exclusions:
+  - condition: "Semi-finished synthetic polymers from Chapter 27 (hydrocarbons)"
+    redirects_to: "Chapter 27"
+  - condition: "Surfactants (surface-active agents)"
+    redirects_to: "3402"
+  - condition: "Artificial waxes"
+    redirects_to: "3404"
+  - condition: "Polysulfides, thiokol"
+    redirects_to: "4001"
+  - condition: "Ion exchangers"
+    redirects_to: "3914 or 2942"
+  - condition: "Individual parts or fittings of cellular rubber/plastics (except artificial sausage casings)"
+    redirects_to: "Classify as if of non-cellular material"
+
+headings:
+  - code: "3901"
+    description: "Polymers of ethylene, in primary forms"
+  - code: "3902"
+    description: "Polymers of propylene or of other olefins, in primary forms"
+  - code: "3903"
+    description: "Polymers of styrene, in primary forms"
+  - code: "3904"
+    description: "Polymers of vinyl chloride or of other halogenated olefins, in primary forms"
+  - code: "3905"
+    description: "Polymers of vinyl acetate or of other vinyl esters, in primary forms; other vinyl polymers in primary forms"
+  - code: "3906"
+    description: "Acrylic polymers in primary forms"
+  - code: "3907"
+    description: "Polyesters, epoxides and polyethers, in primary forms"
+  - code: "3908"
+    description: "Polyamides in primary forms"
+  - code: "3909"
+    description: "Amino-resins, phenolic resins and polyurethanes, in primary forms"
+  - code: "3910"
+    description: "Silicones in primary forms"
+  - code: "3911"
+    description: "Petroleum resins, coumarone-indene resins, polyterpenes, polysulfides, polysulfones and other products specified in Note 1 to this chapter, not elsewhere specified or included, in primary forms"
+  - code: "3912"
+    description: "Cellulose and its chemical derivatives, not elsewhere specified or included, in primary forms"
+  - code: "3913"
+    description: "Natural polymers (for example, alginic acid) and modified natural polymers (for example, hardened proteins, chemical derivatives of natural rubber), not elsewhere specified or included, in primary forms"
+  - code: "3914"
+    description: "Ion-exchangers based on polymers of headings 3901 to 3913, in primary forms"
+  - code: "3915"
+    description: "Waste, parings and scrap, of plastics"
+  - code: "3916"
+    description: "Monofilament of which any cross-sectional dimension exceeds 1 mm, rods, sticks and profile shapes, whether or not surface-worked but not otherwise worked, of plastics"
+  - code: "3917"
+    description: "Tubes, pipes and hoses, and fittings therefor (for example, joints, elbows, flanges), of plastics"
+  - code: "3918"
+    description: "Floor coverings of plastics, whether or not self-adhesive, in rolls or in the form of tiles; wall or ceiling coverings of plastics"
+  - code: "3919"
+    description: "Self-adhesive plates, sheets, film, foil, tape, strip and other flat shapes, of plastics, whether or not in rolls"
+  - code: "3920"
+    description: "Other plates, sheets, film, foil and strip, of plastics, non-cellular and not reinforced, laminated, supported or similarly combined with other materials"
+  - code: "3921"
+    description: "Other plates, sheets, film, foil and strip, of plastics"
+  - code: "3922"
+    description: "Baths, shower baths, sinks, washbasins, bidets, lavatory pans, seats and covers, flushing cisterns and similar sanitary ware, of plastics"
+  - code: "3923"
+    description: "Articles for the conveyance or packing of goods, of plastics; stoppers, lids, caps and other closures, of plastics"
+  - code: "3924"
+    description: "Tableware, kitchenware, other household articles and hygienic or toilet articles, of plastics"
+  - code: "3925"
+    description: "Builders' ware of plastics, not elsewhere specified or included"
+  - code: "3926"
+    description: "Other articles of plastics and articles of other materials of headings 3901 to 3914"
+
+attributes:
+  - id: form_type
+    question: "What form is this plastic product in — raw resin/pellets/powder, plates/sheets/film, tubes/pipes, rods/profile shapes, or finished articles?"
+    type: enum
+    options:
+      - primary_form_resin_pellets_powder_dispersion
+      - monofilament_rod_stick_profile
+      - tube_pipe_hose_fitting
+      - plate_sheet_film_foil_strip
+      - sanitary_ware_bath_sink_toilet
+      - packing_conveyance_container_closure
+      - household_article_tableware_kitchenware
+      - builders_ware
+      - finished_article_other
+      - waste_scrap_parings
+    cost: 1
+    discriminates_at: heading
+    required_for: ["3901-3926"]
+    extraction_hints: ["pellets", "resin", "powder", "dispersion", "sheet", "film", "tube", "pipe", "bottle", "container", "box", "tray"]
+    source_text: >
+      Headings 3901-3914: primary forms. 3915: waste. 3916: monofilament/rods/profiles.
+      3917: tubes/pipes/hoses. 3918-3921: sheets/film/floor coverings. 3922: sanitary ware.
+      3923: packing articles. 3924: household articles. 3925: builders' ware. 3926: other articles.
+    critical_note: "Form is the PRIMARY discriminator in Chapter 39. A polymer in pellet form (3901-3914)
+      is different from the SAME polymer made into a bottle (3923)."
+
+  - id: polymer_type
+    question: "What type of plastic (polymer) is this?"
+    type: enum
+    options:
+      - polyethylene_pe
+      - polypropylene_pp
+      - polystyrene_ps
+      - polyvinyl_chloride_pvc
+      - polyvinyl_acetate_pva
+      - acrylic_polymers
+      - polyesters
+      - epoxides
+      - polyethers
+      - polyamides_nylon
+      - amino_resins
+      - phenolic_resins
+      - polyurethanes_pu
+      - silicones
+      - petroleum_coumarone_resins
+      - cellulose_derivatives
+      - alginic_acid_natural_polymers
+      - other_polymer
+      - not_applicable_mixed_unknown
+    cost: 3
+    discriminates_at: heading
+    required_for: ["3901-3914"]
+    extraction_hints: ["PE", "PP", "PVC", "PS", "PET", "ABS", "nylon", "acrylic", "polyurethane", "silicone", "polycarbonate", "PTFE", "Teflon", "EVA"]
+    source_text: >
+      Headings 3901-3914 split by polymer chemistry: 3901=ethylene, 3902=propylene/olefins,
+      3903=styrene, 3904=vinyl chloride, 3905=vinyl acetate, 3906=acrylic, 3907=polyesters/epoxides,
+      3908=polyamides, 3909=amino/phenolic/PU, 3910=silicones, 3911=petroleum resins,
+      3912=cellulose, 3913=natural polymers.
+    common_synonyms:
+      polyethylene: ["PE", "HDPE", "LDPE", "LLDPE", "polythene"]
+      polypropylene: ["PP", "polyprop"]
+      polystyrene: ["PS", "EPS", "HIPS", "Styrofoam"]
+      polyvinyl_chloride: ["PVC", "vinyl", "uPVC"]
+      polyamides: ["nylon", "PA6", "PA66", "PA12"]
+      polyesters: ["PET", "PBT", "PETG", "polycarbonate", "PC"]
+      polyurethanes: ["PU", "PUR", "urethane"]
+      acrylics: ["PMMA", "acrylic", "plexiglass", "Lucite"]
+      epoxides: ["epoxy", "epoxide resin"]
+      silicones: ["silicone rubber", "RTV"]
+      cellulose: ["cellulose acetate", "CA", "cellophane"]
+
+  - id: specific_gravity
+    question: "For polyethylene (PE), what is the specific gravity?"
+    type: enum
+    options:
+      - less_than_0.94
+      - 0.94_or_more
+      - not_applicable
+    cost: 5
+    discriminates_at: subheading
+    required_for: ["3901"]
+    extraction_hints: ["LDPE", "LLDPE", "HDPE", "specific gravity", "density"]
+    source_text: >
+      3901.10: Polyethylene having a specific gravity of less than 0.94 (LDPE/LLDPE).
+      3901.20: Polyethylene having a specific gravity of 0.94 or more (HDPE).
+    note: "LDPE/LLDPE < 0.94; HDPE >= 0.94. This requires lab testing."
+
+  - id: is_expanded_cellular
+    question: "Is the plastic in cellular (foamed/expanded/spongy) form?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["3918-3926"]
+    extraction_hints: ["foam", "cellular", "expanded", "spongy", "Styrofoam", "foam board", "bubble wrap"]
+    source_text: >
+      3921 specifically covers cellular plates/sheets/film. Non-cellular goes to 3920.
+      Cellular sanitary ware, packing articles, etc. also have specific provisions.
+
+  - id: is_reinforced_laminated
+    question: "Is the plastic reinforced, laminated, supported, or combined with other materials (textile, metal, etc.)?"
+    type: boolean
+    options: [yes, no]
+    cost: 2
+    discriminates_at: heading
+    required_for: ["3919-3921"]
+    extraction_hints: ["reinforced", "laminated", "fiberglass", "composite", "supported", "backed"]
+    source_text: >
+      3920 covers non-cellular, NOT reinforced/laminated/supported plates/sheets/film.
+      3921 covers other plates/sheets/film including reinforced, laminated, cellular, etc.
+
+  - id: self_adhesive
+    question: "Is the plastic self-adhesive (sticky on one side, like tape or sticker material)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["3919-3921"]
+    extraction_hints: ["adhesive", "sticky", "tape", "label", "sticker", "self-adhesive"]
+    source_text: >
+      3919: "Self-adhesive plates, sheets, film, foil, tape, strip..."
+      3920/3921: non-adhesive plates/sheets/film.
+
+  - id: pipe_tube_fitting_type
+    question: "If this is a tube, pipe, or hose, what is its construction and use?"
+    type: enum
+    options:
+      - rigid_pipe_tube
+      - flexible_tube_pipe_hose
+      - hose_with_fittings
+      - fittings_only_joints_elbows_flanges
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["3917"]
+    extraction_hints: ["pipe", "tube", "hose", "tubing", "fitting", "elbow", "coupling", "connector"]
+    source_text: "Heading 3917 article description"
+
+  - id: packing_article_type
+    question: "If this is a packing/conveyance article, what type?"
+    type: enum
+    options:
+      - boxes_cases_crates
+      - sacks_bags
+      - carboys_bottles_flasks
+      - stoppers_lids_caps_closures
+      - spools_cones_bobbins
+      - other_packing_articles
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["3923"]
+    extraction_hints: ["bottle", "jar", "container", "box", "crate", "bag", "sack", "cap", "lid", "closure", "spool"]
+    source_text: "Heading 3923 article description"
+
+  - id: household_article_type
+    question: "If this is a household or toilet article, what type?"
+    type: enum
+    options:
+      - tableware_kitchenware
+      - hygienic_toilet_articles
+      - other_household_articles
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["3924"]
+    extraction_hints: ["cup", "bowl", "plate", "cutting board", "toothbrush", "comb", "bucket", "dustbin"]
+    source_text: "Heading 3924 article description"
+
+  - id: builders_ware_type
+    question: "If this is builders' ware, what type?"
+    type: enum
+    options:
+      - doors_windows_and_frames
+      - shutters_blinds_and_parts
+      - reservoirs_tanks_vats_over_300l
+      - floor_coverings_in_rolls_or_tiles
+      - wall_or_ceiling_coverings
+      - other_builders_ware
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["3925"]
+    extraction_hints: ["door", "window", "shutter", "blind", "tank", "floor tile", "wall covering"]
+    source_text: "Heading 3925 article description"
+
+  - id: sanitary_ware_type
+    question: "If this is sanitary ware, what type?"
+    type: enum
+    options:
+      - baths_shower_baths
+      - sinks_washbasins_bidets
+      - lavatory_pans_seats_covers
+      - flushing_cisterns_similar
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["3922"]
+    extraction_hints: ["bathtub", "shower", "sink", "basin", "toilet", "bidet", "cistern"]
+    source_text: "Heading 3922 article description"
+
+  - id: is_recorded_media
+    question: "Is this a recorded media product (CD, DVD, Blu-ray, software disc) with the content already recorded?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: chapter
+    required_for: ["3923"]
+    extraction_hints: ["CD", "DVD", "Blu-ray", "disc", "software", "recorded"]
+    source_text: >
+      Optical media discs (CDs/DVDs) are classified under Chapter 85 if blank/recorded.
+      Only unrecorded/unused discs of plastic go to Chapter 39.
+    critical_note: >
+      Blank/unrecorded discs => Chapter 39. Recorded discs (music, software, movies) => Chapter 85 (8523/8524).
+
+  - id: flexural_modulus
+    question: "For plates/sheets/film of polyesters, acrylics, or polycarbonates, is the flexural modulus 700 MPa or more (rigid)?"
+    type: enum
+    options:
+      - rigid_700_mpa_or_more
+      - flexible_less_than_700_mpa
+      - not_applicable
+      - unknown
+    cost: 5
+    discriminates_at: subheading
+    required_for: ["3920"]
+    extraction_hints: ["rigid", "flexible", "stiff"]
+    source_text: >
+      Additional U.S. Note 1 to Chapter 39: For heading 3920, "rigid" means having a flexural modulus
+      of 700 MPa or more determined in accordance with ASTM D790.
+    note: "This requires laboratory testing per ASTM D790."
+
+  - id: width_form
+    question: "For plates/sheets/film/strip, what is the width and form?"
+    type: enum
+    options:
+      - rolls_exceeding_20cm_width
+      - rolls_not_exceeding_20cm_width
+      - not_in_rolls
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["3919", "3920", "3921"]
+    extraction_hints: ["roll", "sheet", "film", "width"]
+    source_text: "Subheadings split by roll form and width (20cm threshold)"
+
+  - id: copolymer_dominant_monomer
+    question: "For copolymers, which monomer makes up the greatest proportion by weight?"
+    type: enum
+    options:
+      - ethylene
+      - propylene
+      - styrene
+      - vinyl_chloride
+      - vinyl_acetate
+      - other_monomer
+      - not_applicable_homopolymer
+      - not_sure
+    cost: 4
+    discriminates_at: heading
+    required_for: ["3901-3914"]
+    extraction_hints: ["copolymer", "terpolymer", "blend", "EVA", "ABS", "SAN"]
+    source_text: >
+      Chapter Note 9: "Copolymers are to be classified in the heading covering polymers of that
+      monomer unit which predominates by weight over every other single comonomer unit."
+
+bundles:
+  - name: plastics_form_identification
+    attributes:
+      - form_type
+    trigger: "Always ask first for any Chapter 39 product"
+    order: 1
+
+  - name: polymer_identification
+    attributes:
+      - polymer_type
+      - specific_gravity
+      - copolymer_dominant_monomer
+    trigger: "When form_type is primary_form_resin_pellets_powder_dispersion"
+    order: 2
+
+  - name: film_sheet_details
+    attributes:
+      - is_expanded_cellular
+      - is_reinforced_laminated
+      - self_adhesive
+      - flexural_modulus
+      - width_form
+    trigger: "When form_type is plate_sheet_film_foil_strip"
+    order: 3
+
+  - name: pipe_tube_details
+    attributes:
+      - pipe_tube_fitting_type
+    trigger: "When form_type is tube_pipe_hose_fitting"
+    order: 4
+
+  - name: packing_article_details
+    attributes:
+      - packing_article_type
+      - is_recorded_media
+    trigger: "When form_type is packing_conveyance_container_closure"
+    order: 5
+
+  - name: household_sanitary_builders_details
+    attributes:
+      - household_article_type
+      - sanitary_ware_type
+      - builders_ware_type
+    trigger: "When form_type matches household, sanitary, or builders ware"
+    order: 6

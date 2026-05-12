@@ -1,0 +1,538 @@
+chapter: 85
+chapter_title: "Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles"
+hts_revision: "2026 HTS Revision 7"
+hts_revision_date: "2026-02-20"
+section: "XVI"
+section_title: "Machinery and Mechanical Appliances; Electrical Equipment; Parts Thereof; Sound Recorders and Reproducers, Television Image and Sound Recorders and Reproducers, and Parts and Accessories of Such Articles"
+
+chapter_notes_summary: >
+  Chapter 85 covers all electrical machinery, equipment, and parts. Note 1 excludes: electrically
+  heated blankets/pads (6301), ornamental lamps (7117), bicycles with auxiliary motors (8711), and
+  certain medical/surgical devices. Note 2: "Parts" must be suitable solely/principally for use with
+  apparatus of Chapter 85 (otherwise go to their own headings). Note 3: For classification of
+  composite machines, the machine that performs the principal function determines the heading
+  (GRI 3(c)). Note 4: Parts of general use (screws, springs) are excluded even if for Chapter 85.
+  Note 5: Currency being in current use is excluded (heading 7118). Note 6: Records/tapes/discs
+  containing content (music, video, software) go to 8523-8524; blank media goes by material.
+
+exclusions:
+  - condition: "Electrically heated blankets, pads, clothing"
+    redirects_to: "6301"
+  - condition: "Ornamental/festive lamps (Christmas lights)"
+    redirects_to: "7117 or 9405"
+  - condition: "Bicycles with auxiliary motors"
+    redirects_to: "8711"
+  - condition: "Electro-medical apparatus"
+    redirects_to: "9018-9022"
+  - condition: "Parts of general use (screws, nuts, springs)"
+    redirects_to: "Their own headings"
+  - condition: "Currency in current use"
+    redirects_to: "7118"
+
+headings:
+  - code: "8501"
+    description: "Electric motors and generators (excluding generating sets)"
+  - code: "8502"
+    description: "Electric generating sets and rotary converters"
+  - code: "8504"
+    description: "Electrical transformers, static converters (for example, rectifiers), and inductors"
+  - code: "8505"
+    description: "Electromagnets; permanent magnets and articles intended to become permanent magnets; electromagnetic or permanent magnet chucks, clamps and similar holding devices; electromagnetic couplings, clutches and brakes; electromagnetic lifting heads"
+  - code: "8506"
+    description: "Primary cells and primary batteries"
+  - code: "8507"
+    description: "Electric accumulators, including separators therefor, whether or not rectangular (including square)"
+  - code: "8509"
+    description: "Electromechanical domestic appliances, with self-contained electric motor"
+  - code: "8510"
+    description: "Shavers, hair clippers and hair-removing appliances, with self-contained electric motor"
+  - code: "8511"
+    description: "Electrical ignition or starting equipment of a kind used for spark-ignition or compression-ignition internal combustion engines; generators and cut-outs of a kind used in conjunction with such engines"
+  - code: "8512"
+    description: "Electrical lighting or signaling equipment (excluding articles of heading 8539), windshield wipers, defrosters and demisters, of a kind used for cycles or motor vehicles"
+  - code: "8513"
+    description: "Portable electric lamps designed to function by their own source of energy (for example, dry batteries, accumulators, magnets)"
+  - code: "8514"
+    description: "Industrial or laboratory electric furnaces and ovens; industrial or laboratory induction or dielectric heating equipment"
+  - code: "8515"
+    description: "Electric (including electrically heated gas), laser or other light or photon beam, ultrasonic, electron beam, ionic beam or plasma arc soldering, brazing or welding machines and apparatus"
+  - code: "8516"
+    description: "Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electro-thermic hair-dressing apparatus and hand dryers; electric smoothing irons; other electro-thermic appliances"
+  - code: "8517"
+    description: "Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network"
+  - code: "8518"
+    description: "Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers; audio-frequency electric amplifiers; electric sound amplifier sets"
+  - code: "8519"
+    description: "Sound recording or sound reproducing apparatus"
+  - code: "8521"
+    description: "Video recording or reproducing apparatus, whether or not incorporating a video tuner"
+  - code: "8522"
+    description: "Parts and accessories suitable for use solely or principally with the apparatus of headings 8519 or 8521"
+  - code: "8523"
+    description: "Discs, tapes, solid-state non-volatile storage devices, 'smart cards' and other media for the recording of sound or of other phenomena, whether or not recorded, including matrices and masters for the production of discs"
+  - code: "8524"
+    description: "Flat panel display modules, whether or not incorporating touch-sensitive screens"
+  - code: "8525"
+    description: "Transmission apparatus for radio-broadcasting or television, whether or not incorporating reception apparatus or sound recording or reproducing apparatus; television cameras, digital cameras and video camera recorders"
+  - code: "8526"
+    description: "Radar apparatus, radio navigational aid apparatus and radio remote control apparatus"
+  - code: "8527"
+    description: "Reception apparatus for radio-broadcasting, whether or not combined, in the same housing, with sound recording or reproducing apparatus or a clock"
+  - code: "8528"
+    description: "Monitors and projectors, not incorporating television reception apparatus; reception apparatus for television, whether or not incorporating radio-broadcast receivers or sound or video recording or reproducing apparatus"
+  - code: "8529"
+    description: "Parts suitable for use solely or principally with the apparatus of headings 8525 to 8528"
+  - code: "8530"
+    description: "Electrical signaling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields"
+  - code: "8531"
+    description: "Electric sound or visual signaling apparatus (for example, bells, sirens, indicator panels, burglar or fire alarms), other than those of heading 8512 or 8530"
+  - code: "8532"
+    description: "Electrical capacitors, fixed, variable or adjustable (pre-set)"
+  - code: "8533"
+    description: "Electrical resistors (including rheostats and potentiometers), other than heating resistors"
+  - code: "8534"
+    description: "Printed circuits"
+  - code: "8535"
+    description: "Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, fuses, lightning arresters, voltage limiters, surge suppressors, plugs and other connectors, junction boxes), for a voltage exceeding 1,000 V"
+  - code: "8536"
+    description: "Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, relays, fuses, surge suppressors, plugs, sockets, lamp-holders and other connectors, junction boxes), for a voltage not exceeding 1,000 V"
+  - code: "8537"
+    description: "Boards, panels, consoles, desks, cabinets and other bases, equipped with two or more apparatus of heading 8535 or 8536, for electric control or the distribution of electricity, including those incorporating instruments or apparatus of Chapter 90, and numerical control apparatus, other than switching apparatus of heading 8517"
+  - code: "8538"
+    description: "Parts suitable for use solely or principally with the apparatus of headings 8535, 8536 or 8537"
+  - code: "8539"
+    description: "Electric filament or discharge lamps, including sealed beam lamp units and ultraviolet or infrared lamps; arc lamps; light-emitting diode (LED) lamps"
+  - code: "8540"
+    description: "Thermionic, cold cathode or photocathode tubes (for example, vacuum or vapor or gas filled tubes, mercury arc rectifying tubes, cathode-ray tubes, television camera tubes)"
+  - code: "8541"
+    description: "Diodes, transistors and similar semiconductor devices; photosensitive semiconductor devices, including photovoltaic cells whether or not assembled in modules or made up into panels; light-emitting diodes (LED); mounted piezoelectric crystals"
+  - code: "8542"
+    description: "Electronic integrated circuits"
+  - code: "8543"
+    description: "Electrical machines and apparatus, having individual functions, not specified or included elsewhere"
+  - code: "8544"
+    description: "Insulated (including enameled or anodized) wire, cable (including coaxial cable) and other insulated electric conductors, whether or not fitted with connectors; optical fiber cables"
+  - code: "8545"
+    description: "Carbon electrodes, carbon brushes, lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal"
+  - code: "8546"
+    description: "Electrical insulators of any material"
+  - code: "8547"
+    description: "Insulating fittings for electrical machines, appliances or equipment, being fittings wholly of insulating material apart from any minor components of metal"
+  - code: "8548"
+    description: "Waste and scrap of primary cells, primary batteries and electric accumulators; spent primary cells, spent primary batteries and spent electric accumulators; electrical parts of machinery or apparatus, not specified or included elsewhere"
+  - code: "8549"
+    description: "Electrical and electronic waste and scrap"
+
+attributes:
+  - id: is_electrical
+    question: "Does this article function primarily by electricity or electrical energy?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: chapter
+    required_for: ["8501-8549"]
+    extraction_hints: ["electric", "electrical", "electronic", "battery", "wired", "powered", "voltage", "AC", "DC"]
+    source_text: >
+      Chapter 85 title: "Electrical machinery and equipment and parts thereof"
+    critical_note: "If NO (purely mechanical, no electrical component) => Chapter 84, not 85."
+
+  - id: is_part_accessory
+    question: "Is this a part or accessory for another electrical device (not a complete standalone product)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8501-8549"]
+    extraction_hints: ["part", "component", "replacement", "spare", "accessory", "for use with"]
+    source_text: >
+      Chapter Note 2: "Parts which are suitable for use solely or principally with a particular kind
+      of machine, or with a number of machines of the same heading are to be classified with the
+      machines of that kind or in the appropriate parts heading."
+
+  - id: electrical_function_group
+    question: "What is the primary electrical function of this product?"
+    type: enum
+    options:
+      - power_generation_motor_transformer
+      - battery_energy_storage
+      - telecommunications_networking
+      - audio_sound_recording_reproduction
+      - video_tv_display_recording
+      - computer_data_storage_media
+      - lighting_lamp_led
+      - electronic_component_passive
+      - semiconductor_ic_active
+      - wire_cable_connector
+      - domestic_appliance_heating_cooling
+      - automotive_electrical
+      - security_signaling_alarm
+      - other_electrical
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8501-8549"]
+    extraction_hints: [function keywords from product description]
+    mapping_to_headings:
+      power_generation_motor_transformer: "8501-8505 (motors, generators, transformers, magnets)"
+      battery_energy_storage: "8506-8507 (batteries, accumulators)"
+      telecommunications_networking: "8517 (phones, routers, modems, networking)"
+      audio_sound_recording_reproduction: "8518-8519, 8527 (speakers, headphones, radios, microphones)"
+      video_tv_display_recording: "8521, 8525, 8528 (TVs, monitors, cameras, video recorders)"
+      computer_data_storage_media: "8523-8524, 8542 (discs, SSDs, flat panel displays, ICs)"
+      lighting_lamp_led: "8539 (lamps, LEDs, bulbs)"
+      electronic_component_passive: "8532-8534 (capacitors, resistors, PCBs)"
+      semiconductor_ic_active: "8541-8542 (diodes, transistors, ICs)"
+      wire_cable_connector: "8544, 8536 (wire, cable, connectors, plugs)"
+      domestic_appliance_heating_cooling: "8509-8516 (vacuum, shavers, heaters, irons)"
+      automotive_electrical: "8511-8512 (ignition, lighting for vehicles)"
+      security_signaling_alarm: "8530-8531 (traffic control, alarms, signaling)"
+      other_electrical: "8543, 8545-8548 (other electrical)"
+
+  - id: motor_generator_power
+    question: "For motors or generators, what is the power rating?"
+    type: enum
+    options:
+      - not_exceeding_37_5_w
+      - exceeding_37_5_w_but_not_750_w
+      - exceeding_750_w_but_not_75_kw
+      - exceeding_75_kw
+      - not_applicable
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["8501"]
+    extraction_hints: ["watt", "kilowatt", "HP", "horsepower", "kW", "W"]
+    source_text: "8501 subheadings split by output power"
+
+  - id: transformer_type
+    question: "For transformers or power supplies, what type?"
+    type: enum
+    options:
+      - power_transformer_over_650kva
+      - liquid_dielectric_transformer
+      - voltage_limiter_surge_suppressor
+      - static_converter_rectifier_power_supply
+      - other_transformer_inductor
+      - not_applicable
+    cost: 2
+    discriminates_at: subheading
+    required_for: ["8504"]
+    extraction_hints: ["transformer", "power supply", "adapter", "charger", "rectifier", "inverter"]
+    source_text: "8504 subheadings split by type and capacity"
+
+  - id: battery_type
+    question: "For batteries, what type?"
+    type: enum
+    options:
+      - manganese_dioxide_primary_aa_aaa_etc
+      - mercury_oxide_primary
+      - silver_oxide_primary
+      - lithium_primary
+      - lead_acid_accumulator
+      - nickel_cadmium_nicd
+      - nickel_metal_hydride_nimh
+      - lithium_ion_li_ion
+      - other_battery
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8506", "8507"]
+    extraction_hints: ["AA", "AAA", "9V", "CR2032", "lithium", "lead acid", "NiMH", "Li-ion", "rechargeable"]
+    source_text: "8506 subheadings split by chemistry (MnO2, HgO, AgO, Li). 8507 by accumulator type."
+
+  - id: telecom_device_type
+    question: "For telecommunications/networking equipment, what type of device?"
+    type: enum
+    options:
+      - smartphone_cellular_phone
+      - landline_phone_set
+      - router_modem_gateway
+      - switch_hub_repeater
+      - base_station_cell_tower
+      - wearable_smartwatch_fitness_tracker
+      - other_telecom_apparatus
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8517"]
+    extraction_hints: ["phone", "smartphone", "router", "modem", "switch", "access point", "smartwatch", "fitness tracker"]
+    source_text: >
+      8517 covers: telephone sets (including smartphones), apparatus for transmission/reception
+      of voice/images/data, apparatus for communication in wired/wireless networks.
+    note: >
+      Smartphones are explicitly mentioned in 8517 heading text. Smartwatches/fitness trackers
+      with communication capability also fall under 8517.
+
+  - id: audio_device_type
+    question: "For audio equipment, what type?"
+    type: enum
+    options:
+      - loudspeaker_speaker
+      - headphone_earphone_earbud
+      - microphone
+      - amplifier
+      - radio_receiver
+      - sound_recording_playback_apparatus
+      - combination_unit_radio_recorder_etc
+      - other_audio
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8518", "8519", "8527"]
+    extraction_hints: ["speaker", "headphone", "earbud", "microphone", "amplifier", "radio", "boombox", "recorder"]
+    source_text: "8518 (mics, speakers, headphones, amps), 8519 (sound recording/reproduction), 8527 (radio receivers)"
+
+  - id: video_display_type
+    question: "For video/display equipment, what type?"
+    type: enum
+    options:
+      - television_set_receiver
+      - computer_monitor_display
+      - projector
+      - video_camera_recorder_camcorder
+      - digital_camera
+      - video_recording_reproducing_apparatus
+      - flat_panel_display_module
+      - other_video
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8521", "8525", "8528", "8524"]
+    extraction_hints: ["TV", "television", "monitor", "projector", "camera", "camcorder", "display", "screen"]
+    source_text: >
+      8524: Flat panel display modules. 8528: Monitors and projectors (not TV reception).
+      TV sets incorporating reception => 8528. Digital cameras => 8525. Video recorders => 8521.
+
+  - id: display_technology
+    question: "For display devices, what display technology?"
+    type: enum
+    options:
+      - led_including_oled
+      - lcd_liquid_crystal
+      - other_display_technology
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8524", "8528"]
+    extraction_hints: ["LED", "OLED", "LCD", "QLED", "display technology"]
+    source_text: >
+      8528 subheadings differentiate by reception capability and display type.
+      8524: Flat panel display modules differentiate by technology.
+
+  - id: storage_media_type
+    question: "For data storage media, what type?"
+    type: enum
+    options:
+      - magnetic_tape_disc_hdd
+      - optical_disc_cd_dvd_blu_ray
+      - solid_state_flash_usb_ssd_sd_card
+      - smart_card_chip_card
+      - other_storage_media
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8523"]
+    extraction_hints: ["USB drive", "flash drive", "SD card", "microSD", "SSD", "hard drive", "CD", "DVD", "Blu-ray"]
+    source_text: >
+      8523 covers all recording media. Note 6: Recorded media (music, video, software) stays in
+      8523/8524 — the content does NOT move it to another chapter.
+
+  - id: is_recorded_media
+    question: "Is this media already recorded with content (music, movies, software, data)?"
+    type: boolean
+    options: [yes, no]
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8523"]
+    extraction_hints: ["recorded", "pre-recorded", "software disc", "game disc", "movie DVD"]
+    source_text: >
+      Note 6: "This chapter does not cover records, tapes and other media of heading 8523 or 8524
+      bearing or incorporating recorded matter." However, they are classified by the media type
+      WITH the recorded content — the recording does not move them out of 8523/8524.
+
+  - id: passive_component_type
+    question: "For passive electronic components, what type?"
+    type: enum
+    options:
+      - capacitor
+      - resistor_rheostat_potentiometer
+      - printed_circuit_board_pcb
+      - switch_relay_fuse_under_1000v
+      - switch_relay_fuse_over_1000v
+      - connector_plug_socket_terminal
+      - other_passive_component
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8532-8536"]
+    extraction_hints: ["capacitor", "resistor", "PCB", "circuit board", "switch", "relay", "fuse", "connector", "plug"]
+    source_text: "8532: capacitors; 8533: resistors; 8534: PCBs; 8535-8536: switches/connectors"
+
+  - id: semiconductor_type
+    question: "For semiconductor devices, what type?"
+    type: enum
+    options:
+      - diode_rectifier
+      - transistor_mosfet_igbt
+      - thyristor_triac
+      - led_light_emitting_diode
+      - photovoltaic_cell_solar_panel
+      - piezoelectric_crystal
+      - integrated_circuit_ic_chip
+      - other_semiconductor
+      - not_applicable
+    cost: 2
+    discriminates_at: heading
+    required_for: ["8541-8542"]
+    extraction_hints: ["diode", "transistor", "MOSFET", "LED", "solar cell", "photovoltaic", "IC", "chip", "microprocessor"]
+    source_text: >
+      8541: Diodes, transistors, similar semiconductor devices; LEDs; photovoltaic cells.
+      8542: Electronic integrated circuits (processors, memory, logic chips).
+
+  - id: voltage_rating
+    question: "For electrical switching/protection apparatus, what is the voltage rating?"
+    type: enum
+    options:
+      - not_exceeding_1000_v
+      - exceeding_1000_v
+      - not_applicable
+    cost: 2
+    discriminates_at: heading
+    required_for: ["8535", "8536"]
+    extraction_hints: ["voltage", "V", "kV", "low voltage", "high voltage"]
+    source_text: "8535: voltage exceeding 1,000V. 8536: voltage not exceeding 1,000V."
+
+  - id: wire_cable_type
+    question: "For wire and cable, what type?"
+    type: enum
+    options:
+      - coaxial_cable
+      - optical_fiber_cable
+      - ignition_wiring_harness_vehicle
+      - electric_conductor_with_connectors
+      - other_wire_cable
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8544"]
+    extraction_hints: ["coaxial", "fiber optic", "ethernet cable", "HDMI", "power cable", "wire", "harness"]
+    source_text: "8544 subheadings split by cable type: coaxial, optical fiber, vehicle wiring, other"
+
+  - id: domestic_appliance_type
+    question: "For electromechanical domestic appliances, what type?"
+    type: enum
+    options:
+      - vacuum_cleaner
+      - food_processor_mixer_grinder
+      - shaver_hair_clipper
+      - electric_heater_radiator
+      - electric_iron
+      - coffee_maker_kettle_toaster
+      - hair_dryer_styler
+      - other_domestic_appliance
+      - not_applicable
+    cost: 1
+    discriminates_at: heading
+    required_for: ["8509-8516"]
+    extraction_hints: ["vacuum", "mixer", "blender", "shaver", "iron", "toaster", "coffee maker", "hair dryer"]
+    source_text: "8509: domestic appliances with motor; 8510: shavers; 8516: heating appliances"
+
+  - id: lamp_lighting_type
+    question: "For lamps and lighting, what type?"
+    type: enum
+    options:
+      - led_lamp_light_source
+      - fluorescent_discharge_lamp
+      - filament_incandescent_lamp
+      - ultraviolet_infrared_lamp
+      - arc_lamp
+      - sealed_beam_unit
+      - led_module
+      - other_lighting
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8539"]
+    extraction_hints: ["LED bulb", "LED lamp", "fluorescent", "CFL", "incandescent", "UV lamp", "infrared"]
+    source_text: >
+      8539 covers all electric lamps. Note: LED lamps/lights go to 8539, NOT 8541 (even though
+      LEDs are semiconductor devices). The 2017 HTS amendment moved LED lamps to 8539.
+
+  - id: vehicle_electrical_type
+    question: "For vehicle electrical equipment, what type?"
+    type: enum
+    options:
+      - automotive_lighting_headlight_tail_light
+      - automotive_signaling
+      - windshield_wiper_defroster
+      - ignition_starting_equipment
+      - other_vehicle_electrical
+      - not_applicable
+    cost: 1
+    discriminates_at: subheading
+    required_for: ["8511-8512"]
+    extraction_hints: ["headlight", "taillight", "turn signal", "ignition coil", "starter", "wiper motor"]
+    source_text: "8511: ignition/starting equipment. 8512: lighting/signaling/wipers for vehicles."
+
+bundles:
+  - name: electrical_basic_classification
+    attributes:
+      - is_electrical
+      - is_part_accessory
+      - electrical_function_group
+    trigger: "Always ask first for Chapter 85 items"
+    order: 1
+
+  - name: power_motor_transformer_bundle
+    attributes:
+      - motor_generator_power
+      - transformer_type
+    trigger: "When electrical_function_group is power_generation_motor_transformer"
+    order: 2
+
+  - name: battery_bundle
+    attributes:
+      - battery_type
+    trigger: "When electrical_function_group is battery_energy_storage"
+    order: 3
+
+  - name: telecom_bundle
+    attributes:
+      - telecom_device_type
+    trigger: "When electrical_function_group is telecommunications_networking"
+    order: 4
+
+  - name: audio_video_bundle
+    attributes:
+      - audio_device_type
+      - video_display_type
+      - display_technology
+    trigger: "When electrical_function_group is audio_sound or video_tv"
+    order: 5
+
+  - name: storage_media_bundle
+    attributes:
+      - storage_media_type
+      - is_recorded_media
+    trigger: "When electrical_function_group is computer_data_storage_media"
+    order: 6
+
+  - name: electronic_components_bundle
+    attributes:
+      - passive_component_type
+      - semiconductor_type
+      - voltage_rating
+    trigger: "When electrical_function_group is electronic_component_passive or semiconductor_ic_active"
+    order: 7
+
+  - name: wire_cable_bundle
+    attributes:
+      - wire_cable_type
+    trigger: "When electrical_function_group is wire_cable_connector"
+    order: 8
+
+  - name: domestic_vehicle_lighting_bundle
+    attributes:
+      - domestic_appliance_type
+      - vehicle_electrical_type
+      - lamp_lighting_type
+    trigger: "When electrical_function_group is domestic_appliance, automotive_electrical, or lighting"
+    order: 9
